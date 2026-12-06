@@ -1,6 +1,6 @@
 # dastardlyrat capability catalog
 
-30 entries: the account machine interface and 29 selected capability records across six reviewed batches. Collection, component, and source/package entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.
+31 entries: the account machine interface and 30 selected capability records from six initial batches and a targeted rendering review. Collection, component, and source/package entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.
 
 Emphasis: **flows**. Sections organize browsing by task; category labels describe kinds and can overlap. Each record appears once. Read status, prerequisites, and pinned sources before dependent work.
 
@@ -44,6 +44,7 @@ Emphasis: **flows**. Sections organize browsing by task; category labels describ
   - [miXSR_hexer](#cap-dastardlyrat-mixsr-hexer)
   - [Lazara ReShade Revival Package](#cap-dastardlyrat-lazara-revival-package)
   - [OpenSurface / Camera Obscura](#cap-dastardlyrat-opensurface)
+  - [ReShade Preset Catalog](#cap-dastardlyrat-reshade-preset-catalog)
 - [Category definitions](#category-definitions)
 
 ## Orientation and interfaces
@@ -1507,6 +1508,55 @@ Index Camera Obscura include APIs and image tools for denoising, guided detail, 
 - Scope: Source instructions, supporting status/review documents, and pinned references checked; repository visibility observed public. Historical validation is source-reported. No software installed, applications run, shaders compiled, or capability runtime validation performed in this catalog review.
 
 [Back to contents](#contents)
+
+<a name="cap-dastardlyrat-reshade-preset-catalog"></a>
+
+### ReShade Preset Catalog
+
+Index saved ReShade presets, recorded enabled-technique order, and technique-usage rankings across 89 presets in 38 game folders.
+
+**Identity:** dastardlyrat.reshade-preset-catalog  
+**Name:** ReShade Preset Catalog  
+**Owner:** dastardlyrat  
+**Categories:** reference_resources, templates
+
+**When to use**
+
+- When locating preset settings or consulting the collection's explicitly scoped usage ranking.
+
+**Prerequisites**
+
+- Obtain and inspect the shader implementations required by a selected preset separately.
+- Read the ranking methodology and its excluded custom-effect families.
+
+**Start here:** [Source usage entry point](https://github.com/dastardlyrat/reshade-preset-catalog/blob/42972196723b5545c4060e2be10300998d8783fb/README.md)
+
+**Source**
+
+- Repository: dastardlyrat/reshade-preset-catalog
+- Revision: 42972196723b5545c4060e2be10300998d8783fb
+- Location: [Pinned source location](https://github.com/dastardlyrat/reshade-preset-catalog/tree/42972196723b5545c4060e2be10300998d8783fb)
+- Evidence 1: [Source document](https://github.com/dastardlyrat/reshade-preset-catalog/blob/42972196723b5545c4060e2be10300998d8783fb/README.md)
+- Evidence 2: [Source document](https://github.com/dastardlyrat/reshade-preset-catalog/blob/42972196723b5545c4060e2be10300998d8783fb/Catalog.md)
+
+**Related capabilities**
+
+None recorded.
+
+**Status and limits**
+
+- Source-stated status: Settings-derived reference collection; purpose descriptions are inferred.
+- Availability: Descriptions are not measured effect behavior, and rankings are not quality scores or a complete technique census. Names are counted once per preset case-insensitively, with stated exclusions. Recorded effect order does not establish runtime compatibility or visual acceptance.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 42972196723b5545c4060e2be10300998d8783fb
+- Scope: Pinned source guidance and relevant validation checked. Preset catalog methodology reviewed through a bounded opening sample, not a row-by-row audit. Historical checks and owner feedback remain source-reported. No binary download, installation, shader compile, GPU timing, or application execution performed.
+
+[Back to contents](#contents)
+
 
 ## Category definitions
 
