@@ -1,6 +1,6 @@
 # dastardlyrat capability catalog
 
-Six entries: the account machine interface and five selected capability packages. This is a bounded initial selection, not a complete account inventory. Incoming sources and automated intake remain deferred. Emphasis: flows; other capabilities are welcome.
+Eleven entries: the account machine interface and ten selected capability records across two reviewed batches. Collection and component entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred. Emphasis: flows; other capabilities are welcome.
 
 ## Categories
 
@@ -380,4 +380,312 @@ None recorded.
 - **date**: 2026-12-06
 - **revision**: 6296d94a1b9550eea64c4d3ca4135ec75bad6511
 - **scope**: Documentation and source-reference verification only: package README reviewed and matched to the pinned revision. Historical test claims are source-reported; no packages installed or programs executed in this review.
+
+
+## Generic Data Acquisition Workflow
+
+### id
+
+dastardlyrat.data-acquisition
+
+### name
+
+Generic Data Acquisition Workflow
+
+### owner
+
+dastardlyrat
+
+### categories
+
+- flows
+- templates
+
+### purpose
+
+Define bounded acquisition jobs and preserve source, capture, transformation, exception, and validation records.
+
+### when_to_use
+
+- When preparing an evidence-bearing handoff for an approved capture.
+
+### source
+
+- **repository**: dastardlyrat/workflows
+- **revision**: 6296d94a1b9550eea64c4d3ca4135ec75bad6511
+- **url**: https://github.com/dastardlyrat/workflows/tree/6296d94a1b9550eea64c4d3ca4135ec75bad6511/data-acquisition
+- **evidence**: https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/data-acquisition/README.md
+
+### usage_entry_point
+
+https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/data-acquisition/README.md
+
+### prerequisites
+
+- Define source access, handling, capture rules, exclusions, destinations, and acceptance criteria.
+- Copy blank templates; preserve originals and transform separate copies.
+- Obtain explicit batch clearance before acquisition.
+
+### related_capabilities
+
+None recorded.
+
+### status
+
+- **source_stated**: Instructions and seven blank records; templates and procedure.
+- **availability**: Does not connect to sources or enforce permissions. Null and empty template fields are placeholders. Recorded validation covered package properties, not acquisition or source-code execution.
+- **runtime_validation**: not_performed
+
+### verification
+
+- **date**: 2026-12-06
+- **revision**: 6296d94a1b9550eea64c4d3ca4135ec75bad6511
+- **scope**: Source documentation reviewed and matched to the pinned revision; references checked. Historical validation is source-reported. No installations, runtime tests, acquisition, or database creation performed in this review.
+
+
+## Callable Registry
+
+### id
+
+dastardlyrat.callable-registry
+
+### name
+
+Callable Registry
+
+### owner
+
+dastardlyrat
+
+### categories
+
+- flows
+- tools
+- reference_resources
+
+### purpose
+
+Provide separate routes for exact registered-source extraction and a local callable creation, cloning, and rebuilding example.
+
+### when_to_use
+
+- When checking registered source identity or studying the specific callable-state fixture as separate evidence questions.
+
+### source
+
+- **repository**: dastardlyrat/workflows
+- **revision**: 6296d94a1b9550eea64c4d3ca4135ec75bad6511
+- **url**: https://github.com/dastardlyrat/workflows/tree/6296d94a1b9550eea64c4d3ca4135ec75bad6511/callable-registry
+- **evidence**: https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/callable-registry/README.md ; https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/callable-registry/extraction/README.md ; https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/callable-registry/integration/README.md
+
+### usage_entry_point
+
+https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/callable-registry/README.md
+
+### prerequisites
+
+- Extraction: Python 3.10+, registered source profile, and fresh output directory; no JavaScript execution.
+- Integration: Node.js and application-registered factories; recorded checks used v24.14.0.
+- Validate descriptor version, shape, and allowed type separately before external acceptance.
+
+### related_capabilities
+
+None recorded.
+
+### status
+
+- **source_stated**: Two research routes with separate saved extraction and integration evidence.
+- **availability**: Extraction verifies registered bytes, not authorship or fitness to execute. Integration is a local fixture, not a general descriptor-safety proof. Metadata forwarding, accessor behavior, and some shared-reference cases remain unresolved.
+- **runtime_validation**: not_performed
+
+### verification
+
+- **date**: 2026-12-06
+- **revision**: 6296d94a1b9550eea64c4d3ca4135ec75bad6511
+- **scope**: Source documentation reviewed and matched to the pinned revision; references checked. Historical validation is source-reported. No installations, runtime tests, acquisition, or database creation performed in this review.
+
+
+## Three-Structure Generative Build
+
+### id
+
+dastardlyrat.three-structure-generative-build
+
+### name
+
+Three-Structure Generative Build
+
+### owner
+
+dastardlyrat
+
+### categories
+
+- flows
+- tools
+- templates
+
+### purpose
+
+Separate Scaffold requirements, Shadow-derived planning, and future accepted Building outputs.
+
+### when_to_use
+
+- When deriving a normalized model, blueprint, and blocked queue from explicit project declarations.
+
+### source
+
+- **repository**: dastardlyrat/workflows
+- **revision**: 6296d94a1b9550eea64c4d3ca4135ec75bad6511
+- **url**: https://github.com/dastardlyrat/workflows/tree/6296d94a1b9550eea64c4d3ca4135ec75bad6511/three-structure-generative-build
+- **evidence**: https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/three-structure-generative-build/README.md
+
+### usage_entry_point
+
+https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/three-structure-generative-build/README.md
+
+### prerequisites
+
+- Python 3.10+ standard library.
+- Populate the declaration explicitly; use a fresh output directory outside controlled structures.
+- Follow the master guide and authority/correction routing.
+
+### related_capabilities
+
+None recorded.
+
+### status
+
+- **source_stated**: v1.0 planning bootstrap; documentation refresh.
+- **availability**: Emits planning records and blocked work. Does not generate, run, promote, or roll back product code. Future Building acceptance requires separate implementation, evidence, and authorization.
+- **runtime_validation**: not_performed
+
+### verification
+
+- **date**: 2026-12-06
+- **revision**: 6296d94a1b9550eea64c4d3ca4135ec75bad6511
+- **scope**: Source documentation reviewed and matched to the pinned revision; references checked. Historical validation is source-reported. No installations, runtime tests, acquisition, or database creation performed in this review.
+
+
+## Same-view Fidelity Workflow
+
+### id
+
+dastardlyrat.graphic-media.same-view-fidelity-workflow
+
+### name
+
+Same-view Fidelity Workflow
+
+### owner
+
+dastardlyrat
+
+### categories
+
+- flows
+- tools
+- templates
+
+### purpose
+
+Compare a redraw with a canonical image using source-frame geometry measurements, detail checks, and difference overlays.
+
+### when_to_use
+
+- When checking framing, silhouette, or selected detail survival in the same source view.
+
+### source
+
+- **repository**: dastardlyrat/workflows
+- **revision**: 6296d94a1b9550eea64c4d3ca4135ec75bad6511
+- **url**: https://github.com/dastardlyrat/workflows/tree/6296d94a1b9550eea64c4d3ca4135ec75bad6511/graphic-media/same-view-fidelity-workflow
+- **evidence**: https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/graphic-media/same-view-fidelity-workflow/README.md
+
+### usage_entry_point
+
+https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/graphic-media/same-view-fidelity-workflow/README.md
+
+### prerequisites
+
+- Python 3.10+ and package-declared dependencies.
+- Use a source-specific profile with exact-copy and deliberate-regression controls.
+- Silhouette detection targets a dominant connected subject on a near-white or transparent field.
+
+### related_capabilities
+
+None recorded.
+
+### status
+
+- **source_stated**: Reusable workflow with synthetic fixtures, verifier, profile, and overlays.
+- **availability**: Passing supports only named checks in the source view, not unseen-angle fidelity or overall artistic quality. Incorrect control results require profile or input-pairing repair before candidate evaluation.
+- **runtime_validation**: not_performed
+
+### verification
+
+- **date**: 2026-12-06
+- **revision**: 6296d94a1b9550eea64c4d3ca4135ec75bad6511
+- **scope**: Source documentation reviewed and matched to the pinned revision; references checked. Historical validation is source-reported. No installations, runtime tests, acquisition, or database creation performed in this review.
+
+
+## Knowledge Core Alpha 0.3.0a1
+
+### id
+
+dastardlyrat.knowledge-core
+
+### name
+
+Knowledge Core Alpha 0.3.0a1
+
+### owner
+
+dastardlyrat
+
+### categories
+
+- tools
+- flows
+
+### purpose
+
+Catalog file occurrences separately from byte identity, search metadata, opt into content operations, and export, verify, or restore snapshots.
+
+### when_to_use
+
+- When maintaining a local file-observation catalog with explicit content-retention choices.
+
+### source
+
+- **repository**: dastardlyrat/workflows
+- **revision**: 6296d94a1b9550eea64c4d3ca4135ec75bad6511
+- **url**: https://github.com/dastardlyrat/workflows/tree/6296d94a1b9550eea64c4d3ca4135ec75bad6511/knowledge-core
+- **evidence**: https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/knowledge-core/README.md
+
+### usage_entry_point
+
+https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/knowledge-core/README.md
+
+### prerequisites
+
+- Python 3.11+ with SQLite FTS5; no third-party package required.
+- Keep a fresh database outside the scanned tree; restore into a fresh database.
+- Hashing, extraction, retained text, and content export require their respective explicit controls.
+
+### related_capabilities
+
+None recorded.
+
+### status
+
+- **source_stated**: 0.3.0a1 local catalog alpha.
+- **availability**: No semantic synthesis, inferred relationships, multiwriter operation, signed provenance, or production crash-durability proof. Recorded runtime results are historical; Windows was not exercised. Snapshot consistency is not historical authenticity.
+- **runtime_validation**: not_performed
+
+### verification
+
+- **date**: 2026-12-06
+- **revision**: 6296d94a1b9550eea64c4d3ca4135ec75bad6511
+- **scope**: Source documentation reviewed and matched to the pinned revision; references checked. Historical validation is source-reported. No installations, runtime tests, acquisition, or database creation performed in this review.
 
