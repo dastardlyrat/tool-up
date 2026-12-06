@@ -1,6 +1,6 @@
 # dastardlyrat capability catalog
 
-Twenty-six entries: the account machine interface and twenty-five selected capability records across five reviewed batches. Collection, component, and source/package entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.
+30 entries: the account machine interface and 29 selected capability records across six reviewed batches. Collection, component, and source/package entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.
 
 Emphasis: **flows**. Sections organize browsing by task; category labels describe kinds and can overlap. Each record appears once. Read status, prerequisites, and pinned sources before dependent work.
 
@@ -14,14 +14,18 @@ Emphasis: **flows**. Sections organize browsing by task; category labels describ
   - [Knowledge Core Alpha 0.3.0a1](#cap-dastardlyrat-knowledge-core)
   - [m.A.R.S. Workspace v0.3.0](#cap-dastardlyrat-mars-workspace)
   - [Identity Atomic Cataloger / Extractor v0.3.0](#cap-dastardlyrat-identity-atomic-cataloger)
+  - [MAGE Core sanitized inspection subset](#cap-dastardlyrat-mage-core-inspection-subset)
 - [Acquisition and callable workflows](#acquisition-and-callable-workflows)
   - [Generic Data Acquisition Workflow](#cap-dastardlyrat-data-acquisition)
   - [Callable Registry](#cap-dastardlyrat-callable-registry)
+  - [SF-family / multi-pipe staging review](#cap-dastardlyrat-sf-multipipe-review)
 - [Specification, planning, and artifact lifecycles](#specification-planning-and-artifact-lifecycles)
   - [Software Stack Language Example](#cap-dastardlyrat-software-stack-language)
   - [Three-Structure Generative Build](#cap-dastardlyrat-three-structure-generative-build)
   - [Omnifact Reference v0.8.0](#cap-dastardlyrat-omnifact)
   - [Modular Recursive Plugin Pipeline](#cap-dastardlyrat-modular-recursive-plugin-pipeline)
+  - [Magic Box v0.8.0](#cap-dastardlyrat-magic-box)
+  - [Agentic Control v0.19 paper review](#cap-dastardlyrat-agentic-control-paper-review)
 - [Language and browser workflows](#language-and-browser-workflows)
   - [Lexicon Atlas v0.1.4](#cap-dastardlyrat-lexicon-atlas)
   - [URL Forensics Workbench / Multiplex 0.3.0](#cap-dastardlyrat-multiplex)
@@ -331,6 +335,55 @@ None recorded.
 
 [Back to contents](#contents)
 
+<a name="cap-dastardlyrat-mage-core-inspection-subset"></a>
+
+### MAGE Core sanitized inspection subset
+
+Index retained OSG-3 core definitions, attachment schema, portability and mining contracts, helpers, and a Codex skill adapter.
+
+**Identity:** dastardlyrat.mage-core-inspection-subset  
+**Name:** MAGE Core sanitized inspection subset  
+**Owner:** dastardlyrat  
+**Categories:** reference_resources, templates, skills, adapters
+
+**When to use**
+
+- When inspecting MAGE attachment requirements and the retained skill interface before any separate installation or project attachment.
+
+**Prerequisites**
+
+- Declared core version is 0.1.7-prealpha; folder name is not a 1.7 upgrade.
+- Read the core definition, OSG-3 contract, schema, and applicable portability/mining instructions.
+- Establish approved project, core, input, and output paths before operating retained helpers.
+
+**Start here:** [Source usage entry point](https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/magecore-1.7/README.md)
+
+**Source**
+
+- Repository: dastardlyrat/workflows
+- Revision: 6296d94a1b9550eea64c4d3ca4135ec75bad6511
+- Location: [Pinned source location](https://github.com/dastardlyrat/workflows/tree/6296d94a1b9550eea64c4d3ca4135ec75bad6511/magecore-1.7)
+- Evidence 1: [Source document](https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/magecore-1.7/README.md)
+- Evidence 2: [Source document](https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/magecore-1.7/adapters/codex/mage-core/SKILL.md)
+
+**Related capabilities**
+
+None recorded.
+
+**Status and limits**
+
+- Source-stated status: Sanitized inspection subset containing a retained Codex SKILL.md; not installed or activated by publication.
+- Availability: Recorded 352 checks are static. No tool was executed, adapter installed, project attached, or inventory run in that validation. Retained helpers may write local descriptors, inventories, or path-bearing logs if separately invoked; no runtime compatibility or enforcement is established.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 6296d94a1b9550eea64c4d3ca4135ec75bad6511
+- Scope: Source instructions and supporting reports checked at pinned revisions; public repository visibility and overlap with existing records reviewed. Historical validation is source-reported. No installations, skill activation, program execution, live retrieval, database creation, or runtime tests performed in this catalog review.
+
+[Back to contents](#contents)
+
 ## Acquisition and callable workflows
 
 <a name="cap-dastardlyrat-data-acquisition"></a>
@@ -428,6 +481,54 @@ None recorded.
 - Date: 2026-12-06
 - Revision: 6296d94a1b9550eea64c4d3ca4135ec75bad6511
 - Scope: Source documentation reviewed and matched to the pinned revision; references checked. Historical validation is source-reported. No installations, runtime tests, acquisition, or database creation performed in this review.
+
+[Back to contents](#contents)
+
+<a name="cap-dastardlyrat-sf-multipipe-review"></a>
+
+### SF-family / multi-pipe staging review
+
+Index an SF-family documentary reconstruction and a separate bounded local packet/spool prototype.
+
+**Identity:** dastardlyrat.sf-multipipe-review  
+**Name:** SF-family / multi-pipe staging review  
+**Owner:** dastardlyrat  
+**Categories:** tools, flows, reference_resources
+
+**When to use**
+
+- When inspecting source disposition or explicitly staged local payload/ready pairs without payload execution.
+
+**Prerequisites**
+
+- Python standard library.
+- Read source disposition and open walls before integration.
+- Staging needs explicit confirmation and an isolated local lane; origin/destination hints are not authenticated identities.
+
+**Start here:** [Source usage entry point](https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/sf-multipipe-staging-review/README.md)
+
+**Source**
+
+- Repository: dastardlyrat/workflows
+- Revision: 6296d94a1b9550eea64c4d3ca4135ec75bad6511
+- Location: [Pinned source location](https://github.com/dastardlyrat/workflows/tree/6296d94a1b9550eea64c4d3ca4135ec75bad6511/sf-multipipe-staging-review)
+- Evidence 1: [Source document](https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/sf-multipipe-staging-review/README.md)
+
+**Related capabilities**
+
+None recorded.
+
+**Status and limits**
+
+- Source-stated status: Sanitized non-normative review snapshot v0.1.0.
+- Availability: Stage writes a local payload/ready pair. Scan/inspection do not consume, acknowledge, or execute packets. Cross-host delivery, independent trust, Windows named-pipe behavior, and production admission remain unestablished. Historical failed assertions and documentary issues remain open.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 6296d94a1b9550eea64c4d3ca4135ec75bad6511
+- Scope: Source instructions and supporting reports checked at pinned revisions; public repository visibility and overlap with existing records reviewed. Historical validation is source-reported. No installations, skill activation, program execution, live retrieval, database creation, or runtime tests performed in this catalog review.
 
 [Back to contents](#contents)
 
@@ -620,6 +721,102 @@ None recorded.
 - Date: 2026-12-06
 - Revision: 3edd70485007d1b5456fc8f93ffd04cd508fe4ac
 - Scope: Source documents and pinned references reviewed; repository visibility checked. Historical test results are source-reported. No installation, program execution, dataset acquisition, or runtime validation performed in this catalog review.
+
+[Back to contents](#contents)
+
+<a name="cap-dastardlyrat-magic-box"></a>
+
+### Magic Box v0.8.0
+
+Explore registered JSON operations, mock candidate processing, validation, and explicit external-authority boundary ports.
+
+**Identity:** dastardlyrat.magic-box  
+**Name:** Magic Box v0.8.0  
+**Owner:** dastardlyrat  
+**Categories:** tools, adapters, reference_resources
+
+**When to use**
+
+- When evaluating bounded offline candidate-processing and journal/witness countermodels with synthetic fixtures.
+
+**Prerequisites**
+
+- Clean Python environment with the declared jsonschema dependency.
+- Use the offline source ZIP and synthetic fixtures; trusted host adapters are not sandboxed.
+
+**Start here:** [Source usage entry point](https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/magic-box/README.md)
+
+**Source**
+
+- Repository: dastardlyrat/workflows
+- Revision: 6296d94a1b9550eea64c4d3ca4135ec75bad6511
+- Location: [Pinned source location](https://github.com/dastardlyrat/workflows/tree/6296d94a1b9550eea64c4d3ca4135ec75bad6511/magic-box)
+- Evidence 1: [Source document](https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/magic-box/README.md)
+- Evidence 2: [Source document](https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/magic-box/BOUNDARY.md)
+
+**Related capabilities**
+
+None recorded.
+
+**Status and limits**
+
+- Source-stated status: v0.8.0 public MIT research candidate; offline only.
+- Availability: Mock does not perform inference. Supported live CLI and real SDK construction paths are disabled. Do not deploy for live or billable execution. Journal/witness experiments do not establish production authority, actual spend control, or rollback-proof trust.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 6296d94a1b9550eea64c4d3ca4135ec75bad6511
+- Scope: Source instructions and supporting reports checked at pinned revisions; public repository visibility and overlap with existing records reviewed. Historical validation is source-reported. No installations, skill activation, program execution, live retrieval, database creation, or runtime tests performed in this catalog review.
+
+[Back to contents](#contents)
+
+<a name="cap-dastardlyrat-agentic-control-paper-review"></a>
+
+### Agentic Control v0.19 paper review
+
+Provide a paper procedure separating proposal structure, modeled evidence, and mock-effect records.
+
+**Identity:** dastardlyrat.agentic-control-paper-review  
+**Name:** Agentic Control v0.19 paper review  
+**Owner:** dastardlyrat  
+**Categories:** flows, reference_resources
+
+**When to use**
+
+- When reviewing fictional evidence claims without installing or deploying Agentic Control.
+
+**Prerequisites**
+
+- Use the documentation walkthrough with made-up values only; no installation, credentials, tools, or services are required.
+- Do not translate the exercise into executable actions.
+
+**Start here:** [Source usage entry point](https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/agentic-control/README.md)
+
+**Source**
+
+- Repository: dastardlyrat/workflows
+- Revision: 6296d94a1b9550eea64c4d3ca4135ec75bad6511
+- Location: [Pinned source location](https://github.com/dastardlyrat/workflows/tree/6296d94a1b9550eea64c4d3ca4135ec75bad6511/agentic-control)
+- Evidence 1: [Source document](https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/agentic-control/README.md)
+- Evidence 2: [Source document](https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/agentic-control/HOWTO.md)
+
+**Related capabilities**
+
+- [Omnifact Reference v0.8.0](#cap-dastardlyrat-omnifact) — dastardlyrat.omnifact
+
+**Status and limits**
+
+- Source-stated status: Frozen v0.19 research; documentation-only public reading guide.
+- Availability: No runtime, archive, executable tests, reproduction material, or inspector package is distributed here. Two high-severity release blockers remain open. Do not deploy or connect to real tools, accounts, credentials, personal data, or production services.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 6296d94a1b9550eea64c4d3ca4135ec75bad6511
+- Scope: Source instructions and supporting reports checked at pinned revisions; public repository visibility and overlap with existing records reviewed. Historical validation is source-reported. No installations, skill activation, program execution, live retrieval, database creation, or runtime tests performed in this catalog review.
 
 [Back to contents](#contents)
 
