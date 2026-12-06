@@ -4,7 +4,7 @@
   "repository": "dastardlyrat/tool-up",
   "emphasis": "flows",
   "description": "Account-specific capability catalog emphasizing flows, with room for other capabilities.",
-  "coverage": "Twenty-one entries: the account machine interface and twenty selected capability records across four reviewed batches. Collection and component entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.",
+  "coverage": "Twenty-six entries: the account machine interface and twenty-five selected capability records across five reviewed batches. Collection, component, and source/package entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.",
   "category_definitions": {
     "tools": "Programs or utilities that perform tasks.",
     "skills": "Task guidance packaged for an agent.",
@@ -827,6 +827,213 @@
         "date": "2026-12-06",
         "revision": "490430771d832772680c97acc9124638f70cb5b1",
         "scope": "Source instructions and relevant reports reviewed at pinned revisions; public repository visibility checked. Historical validation is source-reported. No installation, execution, live Windows collection, settings change, or runtime qualification performed for this catalog review."
+      }
+    },
+    {
+      "id": "dastardlyrat.lazara",
+      "name": "Lazara",
+      "owner": "dastardlyrat",
+      "categories": [
+        "tools",
+        "plugins"
+      ],
+      "purpose": "Provide a source-derived ReShade color-recovery and degradation effect with controls and diagnostic views.",
+      "when_to_use": [
+        "When evaluating supported scene-color recovery or intentional luma-preserving degradation."
+      ],
+      "source": {
+        "repository": "dastardlyrat/lazara",
+        "revision": "babf4c874ca71413b1b44f92112ff04d0b9d1544",
+        "url": "https://github.com/dastardlyrat/lazara/tree/babf4c874ca71413b1b44f92112ff04d0b9d1544",
+        "evidence": [
+          "https://github.com/dastardlyrat/lazara/blob/babf4c874ca71413b1b44f92112ff04d0b9d1544/README.md",
+          "https://github.com/dastardlyrat/lazara/blob/babf4c874ca71413b1b44f92112ff04d0b9d1544/docs/VALIDATION.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/dastardlyrat/lazara/blob/babf4c874ca71413b1b44f92112ff04d0b9d1544/README.md",
+      "prerequisites": [
+        "Compatible ReShade installation and preserved documented shader layout.",
+        "Inspect the current source validation and test in the actual game/preset before acceptance."
+      ],
+      "related_capabilities": [
+        "dastardlyrat.lazara-revival-package",
+        "dastardlyrat.opensurface"
+      ],
+      "status": {
+        "source_stated": "Published shader source with static/model checks; live ReShade compile and visual acceptance pending.",
+        "availability": "Current record includes December 4 corrections. Normalized-SDR compatibility does not establish HDR or colorimetric accuracy. No project-wide license is declared. The Revival package's earlier pinned copy must not inherit this source revision's status.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "babf4c874ca71413b1b44f92112ff04d0b9d1544",
+        "scope": "Source instructions, supporting status/review documents, and pinned references checked; repository visibility observed public. Historical validation is source-reported. No software installed, applications run, shaders compiled, or capability runtime validation performed in this catalog review."
+      }
+    },
+    {
+      "id": "dastardlyrat.occult-box",
+      "name": "Occult Box",
+      "owner": "dastardlyrat",
+      "categories": [
+        "tools",
+        "plugins",
+        "libraries"
+      ],
+      "purpose": "Index shader families and reusable include surfaces for image shaping, diagnostics, and lighting experiments.",
+      "when_to_use": [
+        "When selecting a shader family and following its actual effect/include processing path."
+      ],
+      "source": {
+        "repository": "dastardlyrat/Occult-Box",
+        "revision": "d037db1552573d986219bd78891fcb3e4e89f4b8",
+        "url": "https://github.com/dastardlyrat/Occult-Box/tree/d037db1552573d986219bd78891fcb3e4e89f4b8",
+        "evidence": [
+          "https://github.com/dastardlyrat/Occult-Box/blob/d037db1552573d986219bd78891fcb3e4e89f4b8/README.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/dastardlyrat/Occult-Box/blob/d037db1552573d986219bd78891fcb3e4e89f4b8/README.md",
+      "prerequisites": [
+        "Compatible ReShade installation and the selected family's documented dependency layout.",
+        "Inspect diagnostics and source, then compile and test the selected effect individually."
+      ],
+      "related_capabilities": [
+        "dastardlyrat.lazara-revival-package"
+      ],
+      "status": {
+        "source_stated": "Collection-level shader source catalog.",
+        "availability": "Documented 36 effects and 126 headers are source inventory, not universal live-test coverage. Some headers refer to an absent license-notice file; no project-wide replacement terms are inferred.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "d037db1552573d986219bd78891fcb3e4e89f4b8",
+        "scope": "Source instructions, supporting status/review documents, and pinned references checked; repository visibility observed public. Historical validation is source-reported. No software installed, applications run, shaders compiled, or capability runtime validation performed in this catalog review."
+      }
+    },
+    {
+      "id": "dastardlyrat.mixsr-hexer",
+      "name": "miXSR_hexer",
+      "owner": "dastardlyrat",
+      "categories": [
+        "reference_resources",
+        "plugins"
+      ],
+      "purpose": "Locate restricted ReShade preview and audit material, starting with shared-mask orchestration and source/runtime claim comparison.",
+      "when_to_use": [
+        "When inspecting historical shader patterns within the source's permitted private-preview scope."
+      ],
+      "source": {
+        "repository": "dastardlyrat/miXSR_hexer",
+        "revision": "02933336b636739578d88df3fd948a647f97e72a",
+        "url": "https://github.com/dastardlyrat/miXSR_hexer/tree/02933336b636739578d88df3fd948a647f97e72a",
+        "evidence": [
+          "https://github.com/dastardlyrat/miXSR_hexer/blob/02933336b636739578d88df3fd948a647f97e72a/README.md",
+          "https://github.com/dastardlyrat/miXSR_hexer/blob/02933336b636739578d88df3fd948a647f97e72a/LICENSE.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/dastardlyrat/miXSR_hexer/blob/02933336b636739578d88df3fd948a647f97e72a/README.md",
+      "prerequisites": [
+        "Read LICENSE.md before use.",
+        "Use only for private ReShade preview, evaluation, and testing within the stated restrictions.",
+        "Start with the shared-mask orchestrator and add dependent families one at a time."
+      ],
+      "related_capabilities": [],
+      "status": {
+        "source_stated": "RC3-era restricted preview and audit source; not a finished release.",
+        "availability": "Production use and redistribution are prohibited without further permission. Numerous function claims remain provisional or suspected. This catalog links to source and restrictions; it does not copy or distribute shader contents.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "02933336b636739578d88df3fd948a647f97e72a",
+        "scope": "Source instructions, supporting status/review documents, and pinned references checked; repository visibility observed public. Historical validation is source-reported. No software installed, applications run, shaders compiled, or capability runtime validation performed in this catalog review."
+      }
+    },
+    {
+      "id": "dastardlyrat.lazara-revival-package",
+      "name": "Lazara ReShade Revival Package",
+      "owner": "dastardlyrat",
+      "categories": [
+        "flows",
+        "plugins",
+        "tools"
+      ],
+      "purpose": "Coordinate an install-ready preset with 18 techniques across 15 effect files, including same-frame color, luma, and detail capture/reapply.",
+      "when_to_use": [
+        "When evaluating the declared ordered image-processing preset and its pinned dependency closure."
+      ],
+      "source": {
+        "repository": "dastardlyrat/Lazara-Reshade-Revival-Package",
+        "revision": "647168446ab91ca229e92fb99ada263b522de094",
+        "url": "https://github.com/dastardlyrat/Lazara-Reshade-Revival-Package/tree/647168446ab91ca229e92fb99ada263b522de094",
+        "evidence": [
+          "https://github.com/dastardlyrat/Lazara-Reshade-Revival-Package/blob/647168446ab91ca229e92fb99ada263b522de094/README.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/dastardlyrat/Lazara-Reshade-Revival-Package/blob/647168446ab91ca229e92fb99ada263b522de094/README.md",
+      "prerequisites": [
+        "ReShade and the complete packaged directory layout and technique order.",
+        "Preserve the installation's ReShade.fxh and inspect component-specific license boundaries."
+      ],
+      "related_capabilities": [
+        "dastardlyrat.lazara",
+        "dastardlyrat.occult-box",
+        "dastardlyrat.opensurface"
+      ],
+      "status": {
+        "source_stated": "Curated preset and effect package; structural source/preset validation.",
+        "availability": "Pinned source locks and structural validation do not establish a fresh live compile, performance, or visual acceptance run. Bundles earlier source revisions; current standalone source status does not automatically transfer. Component licenses differ.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "647168446ab91ca229e92fb99ada263b522de094",
+        "scope": "Source instructions, supporting status/review documents, and pinned references checked; repository visibility observed public. Historical validation is source-reported. No software installed, applications run, shaders compiled, or capability runtime validation performed in this catalog review."
+      }
+    },
+    {
+      "id": "dastardlyrat.opensurface",
+      "name": "OpenSurface / Camera Obscura",
+      "owner": "dastardlyrat",
+      "categories": [
+        "tools",
+        "plugins",
+        "libraries",
+        "flows"
+      ],
+      "purpose": "Index Camera Obscura include APIs and image tools for denoising, guided detail, same-frame detail caching, and color revival.",
+      "when_to_use": [
+        "When selecting a Camera Obscura member and its installation and diagnostic workflow."
+      ],
+      "source": {
+        "repository": "dastardlyrat/OpenSurface",
+        "revision": "9232e5aaba1e95b8c141e4fa8508fae2fcc428a6",
+        "url": "https://github.com/dastardlyrat/OpenSurface/tree/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6",
+        "evidence": [
+          "https://github.com/dastardlyrat/OpenSurface/blob/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/README.md",
+          "https://github.com/dastardlyrat/OpenSurface/blob/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/docs/VALIDATION.md",
+          "https://github.com/dastardlyrat/OpenSurface/blob/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/PUBLISHING.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/dastardlyrat/OpenSurface/blob/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/README.md",
+      "prerequisites": [
+        "Compatible ReShade installation; follow the chosen member's installation model.",
+        "Preserve the installation's ReShade.fxh; it is not bundled or replaced.",
+        "Inspect member-specific readiness rather than inferring a collection-wide live qualification."
+      ],
+      "related_capabilities": [
+        "dastardlyrat.lazara",
+        "dastardlyrat.lazara-revival-package"
+      ],
+      "status": {
+        "source_stated": "Collection-level public Camera Obscura distribution with member-specific readiness.",
+        "availability": "Recorded 20/20 repository checks establish bounded structural and publication properties, not every effect in every game. Software is MIT unless individual files state otherwise; screenshot terms differ. Shared source and Revival-package material are distinct publication surfaces, not independent implementations.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "9232e5aaba1e95b8c141e4fa8508fae2fcc428a6",
+        "scope": "Source instructions, supporting status/review documents, and pinned references checked; repository visibility observed public. Historical validation is source-reported. No software installed, applications run, shaders compiled, or capability runtime validation performed in this catalog review."
       }
     }
   ]
