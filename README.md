@@ -19,9 +19,9 @@ Read [Using the catalog](docs/USING-THE-CATALOG.md) for practical guidance and [
 | Your task | Catalog section |
 |---|---|
 | Orient a repository request | [Orientation and interfaces](CATALOG.md#orientation-and-interfaces) |
-| Maintain continuity, task records, file catalogs, or definition records | [Workspace records and file catalogs](CATALOG.md#workspace-records-and-file-catalogs) |
-| Plan a capture or inspect callable extraction and integration | [Acquisition and callable workflows](CATALOG.md#acquisition-and-callable-workflows) |
-| Specify software, derive plans, study generations, or assemble pipelines | [Specification, planning, and artifact lifecycles](CATALOG.md#specification-planning-and-artifact-lifecycles) |
+| Maintain workspace records or inspect file catalogs, definitions, and MAGE attachments | [Workspace records and file catalogs](CATALOG.md#workspace-records-and-file-catalogs) |
+| Plan a capture or inspect callable and local packet workflows | [Acquisition and callable workflows](CATALOG.md#acquisition-and-callable-workflows) |
+| Specify software, derive plans, or review artifact, semantic, and action evidence | [Specification, planning, and artifact lifecycles](CATALOG.md#specification-planning-and-artifact-lifecycles) |
 | Explore lexical sources or inspect webmail links | [Language and browser workflows](CATALOG.md#language-and-browser-workflows) |
 | Preserve an image study or check a same-view redraw | [Image study and comparison](CATALOG.md#image-study-and-comparison) |
 | Inspect Windows settings or review explicit configuration changes | [Windows inspection and configuration](CATALOG.md#windows-inspection-and-configuration) |
@@ -29,7 +29,7 @@ Read [Using the catalog](docs/USING-THE-CATALOG.md) for practical guidance and [
 
 ## Current coverage
 
-The catalog contains twenty-six entries: [This Repository Machine Interface](https://github.com/dastardlyrat/this-repository-machine-interface) and twenty-five selected capability records across five reviewed batches. Eight task-oriented sections organize the selection. Collection, component, and source/package entries can overlap, so entry totals are not counts of distinct implementations. This is a bounded selection, not a complete account inventory. Incoming sources and automated intake remain deferred. Empty categories do not mean the account lacks those capabilities.
+The catalog contains 30 entries: [This Repository Machine Interface](https://github.com/dastardlyrat/this-repository-machine-interface) and 29 selected capability records across six reviewed batches. Eight task-oriented sections organize the selection. Collection, component, and source/package entries can overlap, so entry totals are not counts of distinct implementations. This is a bounded selection, not a complete account inventory. Incoming sources and automated intake remain deferred. Empty categories do not mean the account lacks those capabilities.
 
 This catalog is separate from the [account machine interface](https://github.com/dastardlyrat/this-repository-machine-interface). The interface remains the source for its own orientation and request-admission records. Catalog entries point to instructions; they do not grant execution authority or establish runtime readiness.
 
