@@ -14,6 +14,16 @@ This public catalog emphasizes **flows** belonging to dastardlyrat. It also has 
 
 Read [Using the catalog](docs/USING-THE-CATALOG.md) for practical guidance and [Capability records](docs/CAPABILITY-RECORD.md) for the format.
 
+## Find a section
+
+| Your task | Catalog section |
+|---|---|
+| Orient a repository request | [Orientation and interfaces](CATALOG.md#orientation-and-interfaces) |
+| Maintain continuity, track tasks, or catalog files | [Workspace records and file catalogs](CATALOG.md#workspace-records-and-file-catalogs) |
+| Plan a capture or inspect callable extraction and integration | [Acquisition and callable workflows](CATALOG.md#acquisition-and-callable-workflows) |
+| Specify software, derive a plan, or study artifact generations | [Specification, planning, and artifact lifecycles](CATALOG.md#specification-planning-and-artifact-lifecycles) |
+| Preserve an image study or check a same-view redraw | [Image study and comparison](CATALOG.md#image-study-and-comparison) |
+
 ## Current coverage
 
 The catalog contains eleven entries: [This Repository Machine Interface](https://github.com/dastardlyrat/this-repository-machine-interface) and ten selected capability records across two reviewed batches. The selection includes local records, acquisition, callable extraction and integration, build planning, artifact lifecycles, image study and comparison, and file cataloging. Collection and component entries can overlap, so entry totals are not counts of distinct implementations. This is a bounded selection, not a complete account inventory. Incoming sources and automated intake remain deferred. Empty categories do not mean the account lacks those capabilities.
