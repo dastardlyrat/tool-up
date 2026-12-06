@@ -4,7 +4,7 @@
   "repository": "dastardlyrat/tool-up",
   "emphasis": "flows",
   "description": "Account-specific capability catalog emphasizing flows, with room for other capabilities.",
-  "coverage": "Twenty-six entries: the account machine interface and twenty-five selected capability records across five reviewed batches. Collection, component, and source/package entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.",
+  "coverage": "30 entries: the account machine interface and 29 selected capability records across six reviewed batches. Collection, component, and source/package entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.",
   "category_definitions": {
     "tools": "Programs or utilities that perform tasks.",
     "skills": "Task guidance packaged for an agent.",
@@ -1034,6 +1034,165 @@
         "date": "2026-12-06",
         "revision": "9232e5aaba1e95b8c141e4fa8508fae2fcc428a6",
         "scope": "Source instructions, supporting status/review documents, and pinned references checked; repository visibility observed public. Historical validation is source-reported. No software installed, applications run, shaders compiled, or capability runtime validation performed in this catalog review."
+      }
+    },
+    {
+      "id": "dastardlyrat.mage-core-inspection-subset",
+      "name": "MAGE Core sanitized inspection subset",
+      "owner": "dastardlyrat",
+      "categories": [
+        "reference_resources",
+        "templates",
+        "skills",
+        "adapters"
+      ],
+      "purpose": "Index retained OSG-3 core definitions, attachment schema, portability and mining contracts, helpers, and a Codex skill adapter.",
+      "when_to_use": [
+        "When inspecting MAGE attachment requirements and the retained skill interface before any separate installation or project attachment."
+      ],
+      "source": {
+        "repository": "dastardlyrat/workflows",
+        "revision": "6296d94a1b9550eea64c4d3ca4135ec75bad6511",
+        "url": "https://github.com/dastardlyrat/workflows/tree/6296d94a1b9550eea64c4d3ca4135ec75bad6511/magecore-1.7",
+        "evidence": [
+          "https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/magecore-1.7/README.md",
+          "https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/magecore-1.7/adapters/codex/mage-core/SKILL.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/magecore-1.7/README.md",
+      "prerequisites": [
+        "Declared core version is 0.1.7-prealpha; folder name is not a 1.7 upgrade.",
+        "Read the core definition, OSG-3 contract, schema, and applicable portability/mining instructions.",
+        "Establish approved project, core, input, and output paths before operating retained helpers."
+      ],
+      "related_capabilities": [],
+      "status": {
+        "source_stated": "Sanitized inspection subset containing a retained Codex SKILL.md; not installed or activated by publication.",
+        "availability": "Recorded 352 checks are static. No tool was executed, adapter installed, project attached, or inventory run in that validation. Retained helpers may write local descriptors, inventories, or path-bearing logs if separately invoked; no runtime compatibility or enforcement is established.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "6296d94a1b9550eea64c4d3ca4135ec75bad6511",
+        "scope": "Source instructions and supporting reports checked at pinned revisions; public repository visibility and overlap with existing records reviewed. Historical validation is source-reported. No installations, skill activation, program execution, live retrieval, database creation, or runtime tests performed in this catalog review."
+      }
+    },
+    {
+      "id": "dastardlyrat.magic-box",
+      "name": "Magic Box v0.8.0",
+      "owner": "dastardlyrat",
+      "categories": [
+        "tools",
+        "adapters",
+        "reference_resources"
+      ],
+      "purpose": "Explore registered JSON operations, mock candidate processing, validation, and explicit external-authority boundary ports.",
+      "when_to_use": [
+        "When evaluating bounded offline candidate-processing and journal/witness countermodels with synthetic fixtures."
+      ],
+      "source": {
+        "repository": "dastardlyrat/workflows",
+        "revision": "6296d94a1b9550eea64c4d3ca4135ec75bad6511",
+        "url": "https://github.com/dastardlyrat/workflows/tree/6296d94a1b9550eea64c4d3ca4135ec75bad6511/magic-box",
+        "evidence": [
+          "https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/magic-box/README.md",
+          "https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/magic-box/BOUNDARY.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/magic-box/README.md",
+      "prerequisites": [
+        "Clean Python environment with the declared jsonschema dependency.",
+        "Use the offline source ZIP and synthetic fixtures; trusted host adapters are not sandboxed."
+      ],
+      "related_capabilities": [],
+      "status": {
+        "source_stated": "v0.8.0 public MIT research candidate; offline only.",
+        "availability": "Mock does not perform inference. Supported live CLI and real SDK construction paths are disabled. Do not deploy for live or billable execution. Journal/witness experiments do not establish production authority, actual spend control, or rollback-proof trust.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "6296d94a1b9550eea64c4d3ca4135ec75bad6511",
+        "scope": "Source instructions and supporting reports checked at pinned revisions; public repository visibility and overlap with existing records reviewed. Historical validation is source-reported. No installations, skill activation, program execution, live retrieval, database creation, or runtime tests performed in this catalog review."
+      }
+    },
+    {
+      "id": "dastardlyrat.agentic-control-paper-review",
+      "name": "Agentic Control v0.19 paper review",
+      "owner": "dastardlyrat",
+      "categories": [
+        "flows",
+        "reference_resources"
+      ],
+      "purpose": "Provide a paper procedure separating proposal structure, modeled evidence, and mock-effect records.",
+      "when_to_use": [
+        "When reviewing fictional evidence claims without installing or deploying Agentic Control."
+      ],
+      "source": {
+        "repository": "dastardlyrat/workflows",
+        "revision": "6296d94a1b9550eea64c4d3ca4135ec75bad6511",
+        "url": "https://github.com/dastardlyrat/workflows/tree/6296d94a1b9550eea64c4d3ca4135ec75bad6511/agentic-control",
+        "evidence": [
+          "https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/agentic-control/README.md",
+          "https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/agentic-control/HOWTO.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/agentic-control/README.md",
+      "prerequisites": [
+        "Use the documentation walkthrough with made-up values only; no installation, credentials, tools, or services are required.",
+        "Do not translate the exercise into executable actions."
+      ],
+      "related_capabilities": [
+        "dastardlyrat.omnifact"
+      ],
+      "status": {
+        "source_stated": "Frozen v0.19 research; documentation-only public reading guide.",
+        "availability": "No runtime, archive, executable tests, reproduction material, or inspector package is distributed here. Two high-severity release blockers remain open. Do not deploy or connect to real tools, accounts, credentials, personal data, or production services.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "6296d94a1b9550eea64c4d3ca4135ec75bad6511",
+        "scope": "Source instructions and supporting reports checked at pinned revisions; public repository visibility and overlap with existing records reviewed. Historical validation is source-reported. No installations, skill activation, program execution, live retrieval, database creation, or runtime tests performed in this catalog review."
+      }
+    },
+    {
+      "id": "dastardlyrat.sf-multipipe-review",
+      "name": "SF-family / multi-pipe staging review",
+      "owner": "dastardlyrat",
+      "categories": [
+        "tools",
+        "flows",
+        "reference_resources"
+      ],
+      "purpose": "Index an SF-family documentary reconstruction and a separate bounded local packet/spool prototype.",
+      "when_to_use": [
+        "When inspecting source disposition or explicitly staged local payload/ready pairs without payload execution."
+      ],
+      "source": {
+        "repository": "dastardlyrat/workflows",
+        "revision": "6296d94a1b9550eea64c4d3ca4135ec75bad6511",
+        "url": "https://github.com/dastardlyrat/workflows/tree/6296d94a1b9550eea64c4d3ca4135ec75bad6511/sf-multipipe-staging-review",
+        "evidence": [
+          "https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/sf-multipipe-staging-review/README.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/dastardlyrat/workflows/blob/6296d94a1b9550eea64c4d3ca4135ec75bad6511/sf-multipipe-staging-review/README.md",
+      "prerequisites": [
+        "Python standard library.",
+        "Read source disposition and open walls before integration.",
+        "Staging needs explicit confirmation and an isolated local lane; origin/destination hints are not authenticated identities."
+      ],
+      "related_capabilities": [],
+      "status": {
+        "source_stated": "Sanitized non-normative review snapshot v0.1.0.",
+        "availability": "Stage writes a local payload/ready pair. Scan/inspection do not consume, acknowledge, or execute packets. Cross-host delivery, independent trust, Windows named-pipe behavior, and production admission remain unestablished. Historical failed assertions and documentary issues remain open.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "6296d94a1b9550eea64c4d3ca4135ec75bad6511",
+        "scope": "Source instructions and supporting reports checked at pinned revisions; public repository visibility and overlap with existing records reviewed. Historical validation is source-reported. No installations, skill activation, program execution, live retrieval, database creation, or runtime tests performed in this catalog review."
       }
     }
   ]
