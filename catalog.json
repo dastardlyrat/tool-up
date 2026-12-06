@@ -4,7 +4,7 @@
   "repository": "dastardlyrat/tool-up",
   "emphasis": "flows",
   "description": "Account-specific capability catalog emphasizing flows, with room for other capabilities.",
-  "coverage": "Eleven entries: the account machine interface and ten selected capability records across two reviewed batches. Collection and component entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.",
+  "coverage": "Sixteen entries: the account machine interface and fifteen selected capability records across three reviewed batches. Collection and component entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.",
   "category_definitions": {
     "tools": "Programs or utilities that perform tasks.",
     "skills": "Task guidance packaged for an agent.",
@@ -441,6 +441,201 @@
         "date": "2026-12-06",
         "revision": "6296d94a1b9550eea64c4d3ca4135ec75bad6511",
         "scope": "Source documentation reviewed and matched to the pinned revision; references checked. Historical validation is source-reported. No installations, runtime tests, acquisition, or database creation performed in this review."
+      }
+    },
+    {
+      "id": "dastardlyrat.mars-workspace",
+      "name": "m.A.R.S. Workspace v0.3.0",
+      "owner": "dastardlyrat",
+      "categories": [
+        "templates",
+        "flows",
+        "reference_resources"
+      ],
+      "purpose": "Specify portable identity, intent, state, orchestration inventory, and historical provenance records.",
+      "when_to_use": [
+        "When designing or reviewing a tool-less durable workspace description."
+      ],
+      "source": {
+        "repository": "dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace",
+        "revision": "286a373d5cd8fd6e7ae4f38eb538c386f0a08377",
+        "url": "https://github.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/tree/286a373d5cd8fd6e7ae4f38eb538c386f0a08377",
+        "evidence": [
+          "https://github.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/blob/286a373d5cd8fd6e7ae4f38eb538c386f0a08377/README.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/blob/286a373d5cd8fd6e7ae4f38eb538c386f0a08377/README.md",
+      "prerequisites": [
+        "Review the core specification and seed as non-executing data.",
+        "Receiving environments must establish their own resource bindings and authority; historical prompts do not become current instructions."
+      ],
+      "related_capabilities": [],
+      "status": {
+        "source_stated": "v0.3.0 conceptual, operator-directed, paper-first, non-executing specification.",
+        "availability": "No agent runtime, scheduler, executor, automation, or integration code is supplied. The external error/lesson registry remains proposed. Durability describes retention and rehydration records, not guaranteed physical retention.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "286a373d5cd8fd6e7ae4f38eb538c386f0a08377",
+        "scope": "Source documents and pinned references reviewed; repository visibility checked. Historical test results are source-reported. No installation, program execution, dataset acquisition, or runtime validation performed in this catalog review."
+      }
+    },
+    {
+      "id": "dastardlyrat.identity-atomic-cataloger",
+      "name": "Identity Atomic Cataloger / Extractor v0.3.0",
+      "owner": "dastardlyrat",
+      "categories": [
+        "tools",
+        "flows"
+      ],
+      "purpose": "Decompose structured agent-definition JSON into typed provenance-linked atoms, verify and merge catalogs, and compose explicitly selected candidate definitions.",
+      "when_to_use": [
+        "When inspecting source-supported definition records or building a separately approved non-activating catalog."
+      ],
+      "source": {
+        "repository": "dastardlyrat/identity-atomic-cataloger",
+        "revision": "2c1fe9d8c7a4164cc1df9f842c253d073c555f25",
+        "url": "https://github.com/dastardlyrat/identity-atomic-cataloger/tree/2c1fe9d8c7a4164cc1df9f842c253d073c555f25",
+        "evidence": [
+          "https://github.com/dastardlyrat/identity-atomic-cataloger/blob/2c1fe9d8c7a4164cc1df9f842c253d073c555f25/README.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/dastardlyrat/identity-atomic-cataloger/blob/2c1fe9d8c7a4164cc1df9f842c253d073c555f25/README.md",
+      "prerequisites": [
+        "Python 3.10+; runtime uses the standard library, with optional test dependencies separate.",
+        "Review input and output privacy and source rights for each new source.",
+        "Candidate composition uses explicit selections and the supported pinned source profile."
+      ],
+      "related_capabilities": [],
+      "status": {
+        "source_stated": "v0.3.0 non-activating catalog and candidate-composition mechanism.",
+        "availability": "GitHub metadata observed public on 2026-12-06; README still contains a private-repository sentence. Catalog atoms do not instruct identity adoption or grant authority. Original identity archives and startup loaders are not supplied. New inputs can expose sensitive values and require their own review.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "2c1fe9d8c7a4164cc1df9f842c253d073c555f25",
+        "scope": "Source documents and pinned references reviewed; repository visibility checked. Historical test results are source-reported. No installation, program execution, dataset acquisition, or runtime validation performed in this catalog review."
+      }
+    },
+    {
+      "id": "dastardlyrat.modular-recursive-plugin-pipeline",
+      "name": "Modular Recursive Plugin Pipeline",
+      "owner": "dastardlyrat",
+      "categories": [
+        "flows",
+        "tools",
+        "plugins",
+        "interfaces"
+      ],
+      "purpose": "Construct, run, and inspect ordered JavaScript module pipelines with branching, state, lifecycle hooks, and registered-callable reconstruction.",
+      "when_to_use": [
+        "When exploring locally assembled processing stages and observing their data and control flow."
+      ],
+      "source": {
+        "repository": "dastardlyrat/modular-recursive-plugin-pipeline",
+        "revision": "3edd70485007d1b5456fc8f93ffd04cd508fe4ac",
+        "url": "https://github.com/dastardlyrat/modular-recursive-plugin-pipeline/tree/3edd70485007d1b5456fc8f93ffd04cd508fe4ac",
+        "evidence": [
+          "https://github.com/dastardlyrat/modular-recursive-plugin-pipeline/blob/3edd70485007d1b5456fc8f93ffd04cd508fe4ac/README.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/dastardlyrat/modular-recursive-plugin-pipeline/blob/3edd70485007d1b5456fc8f93ffd04cd508fe4ac/README.md",
+      "prerequisites": [
+        "Keep the source directory intact and open source/index.html in a browser; this entry point has no build step.",
+        "Node.js is used for the supplied checks.",
+        "Inspect assembled script load order and each selected plugin's contract."
+      ],
+      "related_capabilities": [],
+      "status": {
+        "source_stated": "Browser workbench with plugin factories and registries; retained v12/v12.4 version-label distinction.",
+        "availability": "The hypervisor shares the JavaScript runtime and is not independent isolation. Cooperative budgets cannot interrupt arbitrary synchronous work. Historical self-tests do not establish complete advanced-plugin coverage or a successful browser session. No standalone project license is included.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "3edd70485007d1b5456fc8f93ffd04cd508fe4ac",
+        "scope": "Source documents and pinned references reviewed; repository visibility checked. Historical test results are source-reported. No installation, program execution, dataset acquisition, or runtime validation performed in this catalog review."
+      }
+    },
+    {
+      "id": "dastardlyrat.lexicon-atlas",
+      "name": "Lexicon Atlas v0.1.4",
+      "owner": "dastardlyrat",
+      "categories": [
+        "tools",
+        "interfaces",
+        "adapters"
+      ],
+      "purpose": "Explore source-separated lexical records, relations, and ranked proposals with local data builders and import/export adapters.",
+      "when_to_use": [
+        "When preparing a source-aware lexical browser from separately permitted datasets."
+      ],
+      "source": {
+        "repository": "dastardlyrat/lexicon-atlas",
+        "revision": "dc2da927c437e2d86e532da9dae6867c1a28237d",
+        "url": "https://github.com/dastardlyrat/lexicon-atlas/tree/dc2da927c437e2d86e532da9dae6867c1a28237d",
+        "evidence": [
+          "https://github.com/dastardlyrat/lexicon-atlas/blob/dc2da927c437e2d86e532da9dae6867c1a28237d/README.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/dastardlyrat/lexicon-atlas/blob/dc2da927c437e2d86e532da9dae6867c1a28237d/README.md",
+      "prerequisites": [
+        "Acquire permitted lexical datasets separately and follow DATA_INSTALLATION.md.",
+        "Finalize staged data before structural validation and browser use.",
+        "Local browser serving uses Python; the optional Electron development scaffold has its own Node dependencies."
+      ],
+      "related_capabilities": [],
+      "status": {
+        "source_stated": "v0.1.4 code-only reference build with a separately linked hosted application.",
+        "availability": "No dictionaries or automatic data downloader are bundled. Synthetic checks do not establish external-corpus correctness or live-site equivalence. Lexical records and rankings do not select meaning or authorize commands. MIT code terms do not relicense third-party data.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "dc2da927c437e2d86e532da9dae6867c1a28237d",
+        "scope": "Source documents and pinned references reviewed; repository visibility checked. Historical test results are source-reported. No installation, program execution, dataset acquisition, or runtime validation performed in this catalog review."
+      }
+    },
+    {
+      "id": "dastardlyrat.multiplex",
+      "name": "URL Forensics Workbench / Multiplex 0.3.0",
+      "owner": "dastardlyrat",
+      "categories": [
+        "plugins",
+        "tools",
+        "flows",
+        "interfaces"
+      ],
+      "purpose": "Inspect supported webmail message links, reveal processing steps, extract encoded destinations, and optionally remove selected tracking parameters.",
+      "when_to_use": [
+        "When reviewing message links and comparing captured original content with processed browser views."
+      ],
+      "source": {
+        "repository": "dastardlyrat/multiplex",
+        "revision": "280872ad9bce40c0cb23db4502ce9524524e37c7",
+        "url": "https://github.com/dastardlyrat/multiplex/tree/280872ad9bce40c0cb23db4502ce9524524e37c7",
+        "evidence": [
+          "https://github.com/dastardlyrat/multiplex/blob/280872ad9bce40c0cb23db4502ce9524524e37c7/README.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/dastardlyrat/multiplex/blob/280872ad9bce40c0cb23db4502ce9524524e37c7/README.md",
+      "prerequisites": [
+        "Firefox 142+ for the declared unsigned extension build.",
+        "Load the development extension temporarily and open a supported message reading view.",
+        "Review effective settings, declared permissions, provider compatibility, and output before sharing."
+      ],
+      "related_capabilities": [],
+      "status": {
+        "source_stated": "0.3.0 unsigned temporary Firefox development extension.",
+        "availability": "Provider compatibility can change. Five recorded dynamic-innerHTML lint warnings remain. URL classifications are rule results, not safety verdicts; the mirror is not an isolation boundary. In-page backup is not a durable mailbox export. Internal rule packs are not a plugin marketplace.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "280872ad9bce40c0cb23db4502ce9524524e37c7",
+        "scope": "Source documents and pinned references reviewed; repository visibility checked. Historical test results are source-reported. No installation, program execution, dataset acquisition, or runtime validation performed in this catalog review."
       }
     }
   ]
