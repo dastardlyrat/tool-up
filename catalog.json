@@ -4,7 +4,7 @@
   "repository": "dastardlyrat/tool-up",
   "emphasis": "flows",
   "description": "Account-specific capability catalog emphasizing flows, with room for other capabilities.",
-  "coverage": "Sixteen entries: the account machine interface and fifteen selected capability records across three reviewed batches. Collection and component entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.",
+  "coverage": "Twenty-one entries: the account machine interface and twenty selected capability records across four reviewed batches. Collection and component entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.",
   "category_definitions": {
     "tools": "Programs or utilities that perform tasks.",
     "skills": "Task guidance packaged for an agent.",
@@ -636,6 +636,197 @@
         "date": "2026-12-06",
         "revision": "280872ad9bce40c0cb23db4502ce9524524e37c7",
         "scope": "Source documents and pinned references reviewed; repository visibility checked. Historical test results are source-reported. No installation, program execution, dataset acquisition, or runtime validation performed in this catalog review."
+      }
+    },
+    {
+      "id": "dastardlyrat.lattice-security-dashboard",
+      "name": "Lattice // Sentinel v0.3.0",
+      "owner": "dastardlyrat",
+      "categories": [
+        "tools",
+        "interfaces"
+      ],
+      "purpose": "Display nineteen Windows sensor groups with source, stale-state, and collection-failure evidence.",
+      "when_to_use": [
+        "When reviewing local Windows observability without changing protection settings."
+      ],
+      "source": {
+        "repository": "dastardlyrat/LatticeSecurityDashboard",
+        "revision": "fdd9e846fed928e8a4be04b2e61558ae26df1d5c",
+        "url": "https://github.com/dastardlyrat/LatticeSecurityDashboard/tree/fdd9e846fed928e8a4be04b2e61558ae26df1d5c",
+        "evidence": [
+          "https://github.com/dastardlyrat/LatticeSecurityDashboard/blob/fdd9e846fed928e8a4be04b2e61558ae26df1d5c/README.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/dastardlyrat/LatticeSecurityDashboard/blob/fdd9e846fed928e8a4be04b2e61558ae26df1d5c/README.md",
+      "prerequisites": [
+        "Windows 10/11, Windows PowerShell 5.1, Python 3.10+, and a browser.",
+        "Default launch collects real readings; review local snapshots before sharing."
+      ],
+      "related_capabilities": [],
+      "status": {
+        "source_stated": "v0.3.0 read-only local Windows dashboard.",
+        "availability": "Loopback server has no local-client authentication. Native live-sensor verification remains outstanding. Readings are not independent security assurance. Current repository metadata is public, while README retains private-repository wording.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "fdd9e846fed928e8a4be04b2e61558ae26df1d5c",
+        "scope": "Source instructions and relevant reports reviewed at pinned revisions; public repository visibility checked. Historical validation is source-reported. No installation, execution, live Windows collection, settings change, or runtime qualification performed for this catalog review."
+      }
+    },
+    {
+      "id": "dastardlyrat.windows-firewall-dashboard",
+      "name": "Windows Firewall Dashboard",
+      "owner": "dastardlyrat",
+      "categories": [
+        "tools",
+        "interfaces"
+      ],
+      "purpose": "Inspect firewall rules, services, listening endpoints, and candidate association evidence.",
+      "when_to_use": [
+        "When reviewing collected firewall and service relationships without rule or service controls."
+      ],
+      "source": {
+        "repository": "dastardlyrat/WindowsFirewallDashboard",
+        "revision": "f5682c228454002689ee8772b94cde2d7f85002f",
+        "url": "https://github.com/dastardlyrat/WindowsFirewallDashboard/tree/f5682c228454002689ee8772b94cde2d7f85002f",
+        "evidence": [
+          "https://github.com/dastardlyrat/WindowsFirewallDashboard/blob/f5682c228454002689ee8772b94cde2d7f85002f/README.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/dastardlyrat/WindowsFirewallDashboard/blob/f5682c228454002689ee8772b94cde2d7f85002f/README.md",
+      "prerequisites": [
+        "Windows, Python 3, Windows PowerShell or PowerShell 7, and a modern browser.",
+        "Request collection manually; snapshots and error text may identify the host."
+      ],
+      "related_capabilities": [],
+      "status": {
+        "source_stated": "Local read-only inspection dashboard; manual collection.",
+        "availability": "Associations do not prove rule applicability or remote reachability. Reads are not an atomic capture. Missing matching baseline leaves default-rule status unverified. Synthetic association checks do not qualify every live collector. No standalone project license is included.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "f5682c228454002689ee8772b94cde2d7f85002f",
+        "scope": "Source instructions and relevant reports reviewed at pinned revisions; public repository visibility checked. Historical validation is source-reported. No installation, execution, live Windows collection, settings change, or runtime qualification performed for this catalog review."
+      }
+    },
+    {
+      "id": "dastardlyrat.windows-power-plan-explorer",
+      "name": "Windows Power Plan Explorer",
+      "owner": "dastardlyrat",
+      "categories": [
+        "tools",
+        "interfaces",
+        "flows"
+      ],
+      "purpose": "Inspect power-plan definitions, AC/DC values, and device diagnostics, with optional confirmed and backed-up plan edits.",
+      "when_to_use": [
+        "When inspecting native power metadata or considering an explicitly authorized plan-value change."
+      ],
+      "source": {
+        "repository": "dastardlyrat/WindowsPowerPlanExplorer",
+        "revision": "195922ae08d848e6a73944c7feff1be95b359381",
+        "url": "https://github.com/dastardlyrat/WindowsPowerPlanExplorer/tree/195922ae08d848e6a73944c7feff1be95b359381",
+        "evidence": [
+          "https://github.com/dastardlyrat/WindowsPowerPlanExplorer/blob/195922ae08d848e6a73944c7feff1be95b359381/README.md",
+          "https://github.com/dastardlyrat/WindowsPowerPlanExplorer/blob/195922ae08d848e6a73944c7feff1be95b359381/PowerExplorer_README.txt"
+        ]
+      },
+      "usage_entry_point": "https://github.com/dastardlyrat/WindowsPowerPlanExplorer/blob/195922ae08d848e6a73944c7feff1be95b359381/README.md",
+      "prerequisites": [
+        "Windows PowerShell 5.1 in STA mode with WinForms; PowerShell 7 is not the supported launcher.",
+        "Editing starts disabled; an edit needs a supported value, confirmation, and a new power-plan backup.",
+        "Keep UI and main scripts together."
+      ],
+      "related_capabilities": [],
+      "status": {
+        "source_stated": "Power Explorer 1.2 with later sectional UI and manual-collection changes.",
+        "availability": "Sample-data checks do not establish live inventory accuracy, policy handling, backup/apply correctness, or specific-edition compatibility. Device inspection stays read-only; confirmed plan edits can change settings. Collection is synchronous without provider timeout/cancellation. No standalone project license is included.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "195922ae08d848e6a73944c7feff1be95b359381",
+        "scope": "Source instructions and relevant reports reviewed at pinned revisions; public repository visibility checked. Historical validation is source-reported. No installation, execution, live Windows collection, settings change, or runtime qualification performed for this catalog review."
+      }
+    },
+    {
+      "id": "dastardlyrat.windows-security-settings-explorer",
+      "name": "Windows Security Settings Explorer",
+      "owner": "dastardlyrat",
+      "categories": [
+        "tools",
+        "interfaces"
+      ],
+      "purpose": "Inspect policy definitions, configuration observations, runtime reports, and explicit partial-inventory states.",
+      "when_to_use": [
+        "When reviewing what local security sources report while preserving unavailable and failed evidence."
+      ],
+      "source": {
+        "repository": "dastardlyrat/WindowsSecuritySettingsExplorer",
+        "revision": "a4578b0432047728a3de5bc9d85bbc35c4ac0ebd",
+        "url": "https://github.com/dastardlyrat/WindowsSecuritySettingsExplorer/tree/a4578b0432047728a3de5bc9d85bbc35c4ac0ebd",
+        "evidence": [
+          "https://github.com/dastardlyrat/WindowsSecuritySettingsExplorer/blob/a4578b0432047728a3de5bc9d85bbc35c4ac0ebd/README.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/dastardlyrat/WindowsSecuritySettingsExplorer/blob/a4578b0432047728a3de5bc9d85bbc35c4ac0ebd/README.md",
+      "prerequisites": [
+        "Windows PowerShell 5.1 and WinForms with compatible Windows providers.",
+        "Start collection explicitly; exported security-posture inventories remain sensitive."
+      ],
+      "related_capabilities": [],
+      "status": {
+        "source_stated": "Read-only 0.1.1 development build with later collection and UI corrections.",
+        "availability": "Recorded sample-data and UI checks do not establish real collector behavior or effective protection. GUI export requires a selected complete run; complete describes the collector sequence, not full security coverage. No standalone project license is included.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "a4578b0432047728a3de5bc9d85bbc35c4ac0ebd",
+        "scope": "Source instructions and relevant reports reviewed at pinned revisions; public repository visibility checked. Historical validation is source-reported. No installation, execution, live Windows collection, settings change, or runtime qualification performed for this catalog review."
+      }
+    },
+    {
+      "id": "dastardlyrat.windows-privacy-set-and-audit",
+      "name": "Windows Privacy Set and Audit v2.0",
+      "owner": "dastardlyrat",
+      "categories": [
+        "tools",
+        "flows",
+        "interfaces"
+      ],
+      "purpose": "Audit curated privacy controls and separately generate guarded setting-change scripts from reviewed targets or profiles.",
+      "when_to_use": [
+        "When inspecting privacy configuration or preparing a separately approved change plan."
+      ],
+      "source": {
+        "repository": "dastardlyrat/windows-privacy-set-and-audit",
+        "revision": "490430771d832772680c97acc9124638f70cb5b1",
+        "url": "https://github.com/dastardlyrat/windows-privacy-set-and-audit/tree/490430771d832772680c97acc9124638f70cb5b1",
+        "evidence": [
+          "https://github.com/dastardlyrat/windows-privacy-set-and-audit/blob/490430771d832772680c97acc9124638f70cb5b1/README.md",
+          "https://github.com/dastardlyrat/windows-privacy-set-and-audit/blob/490430771d832772680c97acc9124638f70cb5b1/PUBLIC_RELEASE_CHECKLIST.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/dastardlyrat/windows-privacy-set-and-audit/blob/490430771d832772680c97acc9124638f70cb5b1/README.md",
+      "prerequisites": [
+        "Windows 11, 64-bit Windows PowerShell 5.1, and WinForms.",
+        "AUDIT reads settings and writes private reports; SET generation writes private scripts.",
+        "Generated scripts preview by default; explicit Apply requests changes with a pre-change backup. Restore is separate."
+      ],
+      "related_capabilities": [],
+      "status": {
+        "source_stated": "v2.0 public-source/offline-validated; not Windows-runtime-certified.",
+        "availability": "Actual Windows runtime certification and change/restore validation remain open. Multiple changes are not atomic. Release checklist retains unchecked publication confirmation despite public repository availability. No software license has been selected. Reports, plans, and backups are private; base64 is not encryption.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "490430771d832772680c97acc9124638f70cb5b1",
+        "scope": "Source instructions and relevant reports reviewed at pinned revisions; public repository visibility checked. Historical validation is source-reported. No installation, execution, live Windows collection, settings change, or runtime qualification performed for this catalog review."
       }
     }
   ]
