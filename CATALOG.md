@@ -1,6 +1,6 @@
 # dastardlyrat capability catalog
 
-Eleven entries: the account machine interface and ten selected capability records across two reviewed batches. Collection and component entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.
+Sixteen entries: the account machine interface and fifteen selected capability records across three reviewed batches. Collection and component entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.
 
 Emphasis: **flows**. Sections organize browsing by task; the category labels on each record describe its kinds and can overlap. Each record appears once. Read its status, prerequisites, and pinned source before dependent work.
 
@@ -12,6 +12,8 @@ Emphasis: **flows**. Sections organize browsing by task; the category labels on 
   - [Generic LLM Workspace Bootstrap 0.5.0](#cap-dastardlyrat-generic-llm-workspace)
   - [Todo Workspace Local 1.0.0-local.1](#cap-dastardlyrat-todo-workspace)
   - [Knowledge Core Alpha 0.3.0a1](#cap-dastardlyrat-knowledge-core)
+  - [m.A.R.S. Workspace v0.3.0](#cap-dastardlyrat-mars-workspace)
+  - [Identity Atomic Cataloger / Extractor v0.3.0](#cap-dastardlyrat-identity-atomic-cataloger)
 - [Acquisition and callable workflows](#acquisition-and-callable-workflows)
   - [Generic Data Acquisition Workflow](#cap-dastardlyrat-data-acquisition)
   - [Callable Registry](#cap-dastardlyrat-callable-registry)
@@ -19,6 +21,10 @@ Emphasis: **flows**. Sections organize browsing by task; the category labels on 
   - [Software Stack Language Example](#cap-dastardlyrat-software-stack-language)
   - [Three-Structure Generative Build](#cap-dastardlyrat-three-structure-generative-build)
   - [Omnifact Reference v0.8.0](#cap-dastardlyrat-omnifact)
+  - [Modular Recursive Plugin Pipeline](#cap-dastardlyrat-modular-recursive-plugin-pipeline)
+- [Language and browser workflows](#language-and-browser-workflows)
+  - [Lexicon Atlas v0.1.4](#cap-dastardlyrat-lexicon-atlas)
+  - [URL Forensics Workbench / Multiplex 0.3.0](#cap-dastardlyrat-multiplex)
 - [Image study and comparison](#image-study-and-comparison)
   - [Forensic Image Reconstruction](#cap-dastardlyrat-graphic-media-forensic-image-reconstruction)
   - [Same-view Fidelity Workflow](#cap-dastardlyrat-graphic-media-same-view-fidelity-workflow)
@@ -215,6 +221,101 @@ None recorded.
 - Date: 2026-12-06
 - Revision: 6296d94a1b9550eea64c4d3ca4135ec75bad6511
 - Scope: Source documentation reviewed and matched to the pinned revision; references checked. Historical validation is source-reported. No installations, runtime tests, acquisition, or database creation performed in this review.
+
+[Back to contents](#contents)
+
+<a name="cap-dastardlyrat-mars-workspace"></a>
+
+### m.A.R.S. Workspace v0.3.0
+
+Specify portable identity, intent, state, orchestration inventory, and historical provenance records.
+
+**Identity:** dastardlyrat.mars-workspace  
+**Name:** m.A.R.S. Workspace v0.3.0  
+**Owner:** dastardlyrat  
+**Categories:** templates, flows, reference_resources
+
+**When to use**
+
+- When designing or reviewing a tool-less durable workspace description.
+
+**Prerequisites**
+
+- Review the core specification and seed as non-executing data.
+- Receiving environments must establish their own resource bindings and authority; historical prompts do not become current instructions.
+
+**Start here:** [Source usage entry point](https://github.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/blob/286a373d5cd8fd6e7ae4f38eb538c386f0a08377/README.md)
+
+**Source**
+
+- Repository: dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace
+- Revision: 286a373d5cd8fd6e7ae4f38eb538c386f0a08377
+- Location: [Pinned source location](https://github.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/tree/286a373d5cd8fd6e7ae4f38eb538c386f0a08377)
+- Evidence 1: [Source document](https://github.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/blob/286a373d5cd8fd6e7ae4f38eb538c386f0a08377/README.md)
+
+**Related capabilities**
+
+None recorded.
+
+**Status and limits**
+
+- Source-stated status: v0.3.0 conceptual, operator-directed, paper-first, non-executing specification.
+- Availability: No agent runtime, scheduler, executor, automation, or integration code is supplied. The external error/lesson registry remains proposed. Durability describes retention and rehydration records, not guaranteed physical retention.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 286a373d5cd8fd6e7ae4f38eb538c386f0a08377
+- Scope: Source documents and pinned references reviewed; repository visibility checked. Historical test results are source-reported. No installation, program execution, dataset acquisition, or runtime validation performed in this catalog review.
+
+[Back to contents](#contents)
+
+<a name="cap-dastardlyrat-identity-atomic-cataloger"></a>
+
+### Identity Atomic Cataloger / Extractor v0.3.0
+
+Decompose structured agent-definition JSON into typed provenance-linked atoms, verify and merge catalogs, and compose explicitly selected candidate definitions.
+
+**Identity:** dastardlyrat.identity-atomic-cataloger  
+**Name:** Identity Atomic Cataloger / Extractor v0.3.0  
+**Owner:** dastardlyrat  
+**Categories:** tools, flows
+
+**When to use**
+
+- When inspecting source-supported definition records or building a separately approved non-activating catalog.
+
+**Prerequisites**
+
+- Python 3.10+; runtime uses the standard library, with optional test dependencies separate.
+- Review input and output privacy and source rights for each new source.
+- Candidate composition uses explicit selections and the supported pinned source profile.
+
+**Start here:** [Source usage entry point](https://github.com/dastardlyrat/identity-atomic-cataloger/blob/2c1fe9d8c7a4164cc1df9f842c253d073c555f25/README.md)
+
+**Source**
+
+- Repository: dastardlyrat/identity-atomic-cataloger
+- Revision: 2c1fe9d8c7a4164cc1df9f842c253d073c555f25
+- Location: [Pinned source location](https://github.com/dastardlyrat/identity-atomic-cataloger/tree/2c1fe9d8c7a4164cc1df9f842c253d073c555f25)
+- Evidence 1: [Source document](https://github.com/dastardlyrat/identity-atomic-cataloger/blob/2c1fe9d8c7a4164cc1df9f842c253d073c555f25/README.md)
+
+**Related capabilities**
+
+None recorded.
+
+**Status and limits**
+
+- Source-stated status: v0.3.0 non-activating catalog and candidate-composition mechanism.
+- Availability: GitHub metadata observed public on 2026-12-06; README still contains a private-repository sentence. Catalog atoms do not instruct identity adoption or grant authority. Original identity archives and startup loaders are not supplied. New inputs can expose sensitive values and require their own review.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 2c1fe9d8c7a4164cc1df9f842c253d073c555f25
+- Scope: Source documents and pinned references reviewed; repository visibility checked. Historical test results are source-reported. No installation, program execution, dataset acquisition, or runtime validation performed in this catalog review.
 
 [Back to contents](#contents)
 
@@ -459,6 +560,152 @@ None recorded.
 - Date: 2026-12-06
 - Revision: 6296d94a1b9550eea64c4d3ca4135ec75bad6511
 - Scope: Documentation and source-reference verification only: package README reviewed and matched to the pinned revision. Historical test claims are source-reported; no packages installed or programs executed in this review.
+
+[Back to contents](#contents)
+
+<a name="cap-dastardlyrat-modular-recursive-plugin-pipeline"></a>
+
+### Modular Recursive Plugin Pipeline
+
+Construct, run, and inspect ordered JavaScript module pipelines with branching, state, lifecycle hooks, and registered-callable reconstruction.
+
+**Identity:** dastardlyrat.modular-recursive-plugin-pipeline  
+**Name:** Modular Recursive Plugin Pipeline  
+**Owner:** dastardlyrat  
+**Categories:** flows, tools, plugins, interfaces
+
+**When to use**
+
+- When exploring locally assembled processing stages and observing their data and control flow.
+
+**Prerequisites**
+
+- Keep the source directory intact and open source/index.html in a browser; this entry point has no build step.
+- Node.js is used for the supplied checks.
+- Inspect assembled script load order and each selected plugin's contract.
+
+**Start here:** [Source usage entry point](https://github.com/dastardlyrat/modular-recursive-plugin-pipeline/blob/3edd70485007d1b5456fc8f93ffd04cd508fe4ac/README.md)
+
+**Source**
+
+- Repository: dastardlyrat/modular-recursive-plugin-pipeline
+- Revision: 3edd70485007d1b5456fc8f93ffd04cd508fe4ac
+- Location: [Pinned source location](https://github.com/dastardlyrat/modular-recursive-plugin-pipeline/tree/3edd70485007d1b5456fc8f93ffd04cd508fe4ac)
+- Evidence 1: [Source document](https://github.com/dastardlyrat/modular-recursive-plugin-pipeline/blob/3edd70485007d1b5456fc8f93ffd04cd508fe4ac/README.md)
+
+**Related capabilities**
+
+None recorded.
+
+**Status and limits**
+
+- Source-stated status: Browser workbench with plugin factories and registries; retained v12/v12.4 version-label distinction.
+- Availability: The hypervisor shares the JavaScript runtime and is not independent isolation. Cooperative budgets cannot interrupt arbitrary synchronous work. Historical self-tests do not establish complete advanced-plugin coverage or a successful browser session. No standalone project license is included.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 3edd70485007d1b5456fc8f93ffd04cd508fe4ac
+- Scope: Source documents and pinned references reviewed; repository visibility checked. Historical test results are source-reported. No installation, program execution, dataset acquisition, or runtime validation performed in this catalog review.
+
+[Back to contents](#contents)
+
+## Language and browser workflows
+
+<a name="cap-dastardlyrat-lexicon-atlas"></a>
+
+### Lexicon Atlas v0.1.4
+
+Explore source-separated lexical records, relations, and ranked proposals with local data builders and import/export adapters.
+
+**Identity:** dastardlyrat.lexicon-atlas  
+**Name:** Lexicon Atlas v0.1.4  
+**Owner:** dastardlyrat  
+**Categories:** tools, interfaces, adapters
+
+**When to use**
+
+- When preparing a source-aware lexical browser from separately permitted datasets.
+
+**Prerequisites**
+
+- Acquire permitted lexical datasets separately and follow DATA_INSTALLATION.md.
+- Finalize staged data before structural validation and browser use.
+- Local browser serving uses Python; the optional Electron development scaffold has its own Node dependencies.
+
+**Start here:** [Source usage entry point](https://github.com/dastardlyrat/lexicon-atlas/blob/dc2da927c437e2d86e532da9dae6867c1a28237d/README.md)
+
+**Source**
+
+- Repository: dastardlyrat/lexicon-atlas
+- Revision: dc2da927c437e2d86e532da9dae6867c1a28237d
+- Location: [Pinned source location](https://github.com/dastardlyrat/lexicon-atlas/tree/dc2da927c437e2d86e532da9dae6867c1a28237d)
+- Evidence 1: [Source document](https://github.com/dastardlyrat/lexicon-atlas/blob/dc2da927c437e2d86e532da9dae6867c1a28237d/README.md)
+
+**Related capabilities**
+
+None recorded.
+
+**Status and limits**
+
+- Source-stated status: v0.1.4 code-only reference build with a separately linked hosted application.
+- Availability: No dictionaries or automatic data downloader are bundled. Synthetic checks do not establish external-corpus correctness or live-site equivalence. Lexical records and rankings do not select meaning or authorize commands. MIT code terms do not relicense third-party data.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: dc2da927c437e2d86e532da9dae6867c1a28237d
+- Scope: Source documents and pinned references reviewed; repository visibility checked. Historical test results are source-reported. No installation, program execution, dataset acquisition, or runtime validation performed in this catalog review.
+
+[Back to contents](#contents)
+
+<a name="cap-dastardlyrat-multiplex"></a>
+
+### URL Forensics Workbench / Multiplex 0.3.0
+
+Inspect supported webmail message links, reveal processing steps, extract encoded destinations, and optionally remove selected tracking parameters.
+
+**Identity:** dastardlyrat.multiplex  
+**Name:** URL Forensics Workbench / Multiplex 0.3.0  
+**Owner:** dastardlyrat  
+**Categories:** plugins, tools, flows, interfaces
+
+**When to use**
+
+- When reviewing message links and comparing captured original content with processed browser views.
+
+**Prerequisites**
+
+- Firefox 142+ for the declared unsigned extension build.
+- Load the development extension temporarily and open a supported message reading view.
+- Review effective settings, declared permissions, provider compatibility, and output before sharing.
+
+**Start here:** [Source usage entry point](https://github.com/dastardlyrat/multiplex/blob/280872ad9bce40c0cb23db4502ce9524524e37c7/README.md)
+
+**Source**
+
+- Repository: dastardlyrat/multiplex
+- Revision: 280872ad9bce40c0cb23db4502ce9524524e37c7
+- Location: [Pinned source location](https://github.com/dastardlyrat/multiplex/tree/280872ad9bce40c0cb23db4502ce9524524e37c7)
+- Evidence 1: [Source document](https://github.com/dastardlyrat/multiplex/blob/280872ad9bce40c0cb23db4502ce9524524e37c7/README.md)
+
+**Related capabilities**
+
+None recorded.
+
+**Status and limits**
+
+- Source-stated status: 0.3.0 unsigned temporary Firefox development extension.
+- Availability: Provider compatibility can change. Five recorded dynamic-innerHTML lint warnings remain. URL classifications are rule results, not safety verdicts; the mirror is not an isolation boundary. In-page backup is not a durable mailbox export. Internal rule packs are not a plugin marketplace.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 280872ad9bce40c0cb23db4502ce9524524e37c7
+- Scope: Source documents and pinned references reviewed; repository visibility checked. Historical test results are source-reported. No installation, program execution, dataset acquisition, or runtime validation performed in this catalog review.
 
 [Back to contents](#contents)
 
