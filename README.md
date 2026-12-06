@@ -24,10 +24,11 @@ Read [Using the catalog](docs/USING-THE-CATALOG.md) for practical guidance and [
 | Specify software, derive plans, study generations, or assemble pipelines | [Specification, planning, and artifact lifecycles](CATALOG.md#specification-planning-and-artifact-lifecycles) |
 | Explore lexical sources or inspect webmail links | [Language and browser workflows](CATALOG.md#language-and-browser-workflows) |
 | Preserve an image study or check a same-view redraw | [Image study and comparison](CATALOG.md#image-study-and-comparison) |
+| Inspect Windows settings or review explicit configuration changes | [Windows inspection and configuration](CATALOG.md#windows-inspection-and-configuration) |
 
 ## Current coverage
 
-The catalog contains sixteen entries: [This Repository Machine Interface](https://github.com/dastardlyrat/this-repository-machine-interface) and fifteen selected capability records across three reviewed batches. Six task-oriented sections organize the selection. Collection and component entries can overlap, so entry totals are not counts of distinct implementations. This is a bounded selection, not a complete account inventory. Incoming sources and automated intake remain deferred. Empty categories do not mean the account lacks those capabilities.
+The catalog contains twenty-one entries: [This Repository Machine Interface](https://github.com/dastardlyrat/this-repository-machine-interface) and twenty selected capability records across four reviewed batches. Seven task-oriented sections organize the selection. Collection and component entries can overlap, so entry totals are not counts of distinct implementations. This is a bounded selection, not a complete account inventory. Incoming sources and automated intake remain deferred. Empty categories do not mean the account lacks those capabilities.
 
 This catalog is separate from the [account machine interface](https://github.com/dastardlyrat/this-repository-machine-interface). The interface remains the source for its own orientation and request-admission records. Catalog entries point to instructions; they do not grant execution authority or establish runtime readiness.
 
