@@ -1,8 +1,8 @@
 # dastardlyrat capability catalog
 
-Sixteen entries: the account machine interface and fifteen selected capability records across three reviewed batches. Collection and component entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.
+Twenty-one entries: the account machine interface and twenty selected capability records across four reviewed batches. Collection and component entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.
 
-Emphasis: **flows**. Sections organize browsing by task; the category labels on each record describe its kinds and can overlap. Each record appears once. Read its status, prerequisites, and pinned source before dependent work.
+Emphasis: **flows**. Sections organize browsing by task; category labels describe kinds and can overlap. Each record appears once. Read status, prerequisites, and pinned sources before dependent work.
 
 ## Contents
 
@@ -28,6 +28,12 @@ Emphasis: **flows**. Sections organize browsing by task; the category labels on 
 - [Image study and comparison](#image-study-and-comparison)
   - [Forensic Image Reconstruction](#cap-dastardlyrat-graphic-media-forensic-image-reconstruction)
   - [Same-view Fidelity Workflow](#cap-dastardlyrat-graphic-media-same-view-fidelity-workflow)
+- [Windows inspection and configuration](#windows-inspection-and-configuration)
+  - [Lattice // Sentinel v0.3.0](#cap-dastardlyrat-lattice-security-dashboard)
+  - [Windows Firewall Dashboard](#cap-dastardlyrat-windows-firewall-dashboard)
+  - [Windows Power Plan Explorer](#cap-dastardlyrat-windows-power-plan-explorer)
+  - [Windows Security Settings Explorer](#cap-dastardlyrat-windows-security-settings-explorer)
+  - [Windows Privacy Set and Audit v2.0](#cap-dastardlyrat-windows-privacy-set-and-audit)
 - [Category definitions](#category-definitions)
 
 ## Orientation and interfaces
@@ -804,6 +810,249 @@ None recorded.
 - Date: 2026-12-06
 - Revision: 6296d94a1b9550eea64c4d3ca4135ec75bad6511
 - Scope: Source documentation reviewed and matched to the pinned revision; references checked. Historical validation is source-reported. No installations, runtime tests, acquisition, or database creation performed in this review.
+
+[Back to contents](#contents)
+
+## Windows inspection and configuration
+
+Read each record's effect boundary. Read-only inspection can still write private reports; optional editing and generated-script application are separate operations. An observation is not proof of effective protection.
+
+<a name="cap-dastardlyrat-lattice-security-dashboard"></a>
+
+### Lattice // Sentinel v0.3.0
+
+Display nineteen Windows sensor groups with source, stale-state, and collection-failure evidence.
+
+**Identity:** dastardlyrat.lattice-security-dashboard  
+**Name:** Lattice // Sentinel v0.3.0  
+**Owner:** dastardlyrat  
+**Categories:** tools, interfaces
+
+**When to use**
+
+- When reviewing local Windows observability without changing protection settings.
+
+**Prerequisites**
+
+- Windows 10/11, Windows PowerShell 5.1, Python 3.10+, and a browser.
+- Default launch collects real readings; review local snapshots before sharing.
+
+**Start here:** [Source usage entry point](https://github.com/dastardlyrat/LatticeSecurityDashboard/blob/fdd9e846fed928e8a4be04b2e61558ae26df1d5c/README.md)
+
+**Source**
+
+- Repository: dastardlyrat/LatticeSecurityDashboard
+- Revision: fdd9e846fed928e8a4be04b2e61558ae26df1d5c
+- Location: [Pinned source location](https://github.com/dastardlyrat/LatticeSecurityDashboard/tree/fdd9e846fed928e8a4be04b2e61558ae26df1d5c)
+- Evidence 1: [Source document](https://github.com/dastardlyrat/LatticeSecurityDashboard/blob/fdd9e846fed928e8a4be04b2e61558ae26df1d5c/README.md)
+
+**Related capabilities**
+
+None recorded.
+
+**Status and limits**
+
+- Source-stated status: v0.3.0 read-only local Windows dashboard.
+- Availability: Loopback server has no local-client authentication. Native live-sensor verification remains outstanding. Readings are not independent security assurance. Current repository metadata is public, while README retains private-repository wording.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: fdd9e846fed928e8a4be04b2e61558ae26df1d5c
+- Scope: Source instructions and relevant reports reviewed at pinned revisions; public repository visibility checked. Historical validation is source-reported. No installation, execution, live Windows collection, settings change, or runtime qualification performed for this catalog review.
+
+[Back to contents](#contents)
+
+<a name="cap-dastardlyrat-windows-firewall-dashboard"></a>
+
+### Windows Firewall Dashboard
+
+Inspect firewall rules, services, listening endpoints, and candidate association evidence.
+
+**Identity:** dastardlyrat.windows-firewall-dashboard  
+**Name:** Windows Firewall Dashboard  
+**Owner:** dastardlyrat  
+**Categories:** tools, interfaces
+
+**When to use**
+
+- When reviewing collected firewall and service relationships without rule or service controls.
+
+**Prerequisites**
+
+- Windows, Python 3, Windows PowerShell or PowerShell 7, and a modern browser.
+- Request collection manually; snapshots and error text may identify the host.
+
+**Start here:** [Source usage entry point](https://github.com/dastardlyrat/WindowsFirewallDashboard/blob/f5682c228454002689ee8772b94cde2d7f85002f/README.md)
+
+**Source**
+
+- Repository: dastardlyrat/WindowsFirewallDashboard
+- Revision: f5682c228454002689ee8772b94cde2d7f85002f
+- Location: [Pinned source location](https://github.com/dastardlyrat/WindowsFirewallDashboard/tree/f5682c228454002689ee8772b94cde2d7f85002f)
+- Evidence 1: [Source document](https://github.com/dastardlyrat/WindowsFirewallDashboard/blob/f5682c228454002689ee8772b94cde2d7f85002f/README.md)
+
+**Related capabilities**
+
+None recorded.
+
+**Status and limits**
+
+- Source-stated status: Local read-only inspection dashboard; manual collection.
+- Availability: Associations do not prove rule applicability or remote reachability. Reads are not an atomic capture. Missing matching baseline leaves default-rule status unverified. Synthetic association checks do not qualify every live collector. No standalone project license is included.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: f5682c228454002689ee8772b94cde2d7f85002f
+- Scope: Source instructions and relevant reports reviewed at pinned revisions; public repository visibility checked. Historical validation is source-reported. No installation, execution, live Windows collection, settings change, or runtime qualification performed for this catalog review.
+
+[Back to contents](#contents)
+
+<a name="cap-dastardlyrat-windows-power-plan-explorer"></a>
+
+### Windows Power Plan Explorer
+
+Inspect power-plan definitions, AC/DC values, and device diagnostics, with optional confirmed and backed-up plan edits.
+
+**Identity:** dastardlyrat.windows-power-plan-explorer  
+**Name:** Windows Power Plan Explorer  
+**Owner:** dastardlyrat  
+**Categories:** tools, interfaces, flows
+
+**When to use**
+
+- When inspecting native power metadata or considering an explicitly authorized plan-value change.
+
+**Prerequisites**
+
+- Windows PowerShell 5.1 in STA mode with WinForms; PowerShell 7 is not the supported launcher.
+- Editing starts disabled; an edit needs a supported value, confirmation, and a new power-plan backup.
+- Keep UI and main scripts together.
+
+**Start here:** [Source usage entry point](https://github.com/dastardlyrat/WindowsPowerPlanExplorer/blob/195922ae08d848e6a73944c7feff1be95b359381/README.md)
+
+**Source**
+
+- Repository: dastardlyrat/WindowsPowerPlanExplorer
+- Revision: 195922ae08d848e6a73944c7feff1be95b359381
+- Location: [Pinned source location](https://github.com/dastardlyrat/WindowsPowerPlanExplorer/tree/195922ae08d848e6a73944c7feff1be95b359381)
+- Evidence 1: [Source document](https://github.com/dastardlyrat/WindowsPowerPlanExplorer/blob/195922ae08d848e6a73944c7feff1be95b359381/README.md)
+- Evidence 2: [Source document](https://github.com/dastardlyrat/WindowsPowerPlanExplorer/blob/195922ae08d848e6a73944c7feff1be95b359381/PowerExplorer_README.txt)
+
+**Related capabilities**
+
+None recorded.
+
+**Status and limits**
+
+- Source-stated status: Power Explorer 1.2 with later sectional UI and manual-collection changes.
+- Availability: Sample-data checks do not establish live inventory accuracy, policy handling, backup/apply correctness, or specific-edition compatibility. Device inspection stays read-only; confirmed plan edits can change settings. Collection is synchronous without provider timeout/cancellation. No standalone project license is included.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 195922ae08d848e6a73944c7feff1be95b359381
+- Scope: Source instructions and relevant reports reviewed at pinned revisions; public repository visibility checked. Historical validation is source-reported. No installation, execution, live Windows collection, settings change, or runtime qualification performed for this catalog review.
+
+[Back to contents](#contents)
+
+<a name="cap-dastardlyrat-windows-security-settings-explorer"></a>
+
+### Windows Security Settings Explorer
+
+Inspect policy definitions, configuration observations, runtime reports, and explicit partial-inventory states.
+
+**Identity:** dastardlyrat.windows-security-settings-explorer  
+**Name:** Windows Security Settings Explorer  
+**Owner:** dastardlyrat  
+**Categories:** tools, interfaces
+
+**When to use**
+
+- When reviewing what local security sources report while preserving unavailable and failed evidence.
+
+**Prerequisites**
+
+- Windows PowerShell 5.1 and WinForms with compatible Windows providers.
+- Start collection explicitly; exported security-posture inventories remain sensitive.
+
+**Start here:** [Source usage entry point](https://github.com/dastardlyrat/WindowsSecuritySettingsExplorer/blob/a4578b0432047728a3de5bc9d85bbc35c4ac0ebd/README.md)
+
+**Source**
+
+- Repository: dastardlyrat/WindowsSecuritySettingsExplorer
+- Revision: a4578b0432047728a3de5bc9d85bbc35c4ac0ebd
+- Location: [Pinned source location](https://github.com/dastardlyrat/WindowsSecuritySettingsExplorer/tree/a4578b0432047728a3de5bc9d85bbc35c4ac0ebd)
+- Evidence 1: [Source document](https://github.com/dastardlyrat/WindowsSecuritySettingsExplorer/blob/a4578b0432047728a3de5bc9d85bbc35c4ac0ebd/README.md)
+
+**Related capabilities**
+
+None recorded.
+
+**Status and limits**
+
+- Source-stated status: Read-only 0.1.1 development build with later collection and UI corrections.
+- Availability: Recorded sample-data and UI checks do not establish real collector behavior or effective protection. GUI export requires a selected complete run; complete describes the collector sequence, not full security coverage. No standalone project license is included.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: a4578b0432047728a3de5bc9d85bbc35c4ac0ebd
+- Scope: Source instructions and relevant reports reviewed at pinned revisions; public repository visibility checked. Historical validation is source-reported. No installation, execution, live Windows collection, settings change, or runtime qualification performed for this catalog review.
+
+[Back to contents](#contents)
+
+<a name="cap-dastardlyrat-windows-privacy-set-and-audit"></a>
+
+### Windows Privacy Set and Audit v2.0
+
+Audit curated privacy controls and separately generate guarded setting-change scripts from reviewed targets or profiles.
+
+**Identity:** dastardlyrat.windows-privacy-set-and-audit  
+**Name:** Windows Privacy Set and Audit v2.0  
+**Owner:** dastardlyrat  
+**Categories:** tools, flows, interfaces
+
+**When to use**
+
+- When inspecting privacy configuration or preparing a separately approved change plan.
+
+**Prerequisites**
+
+- Windows 11, 64-bit Windows PowerShell 5.1, and WinForms.
+- AUDIT reads settings and writes private reports; SET generation writes private scripts.
+- Generated scripts preview by default; explicit Apply requests changes with a pre-change backup. Restore is separate.
+
+**Start here:** [Source usage entry point](https://github.com/dastardlyrat/windows-privacy-set-and-audit/blob/490430771d832772680c97acc9124638f70cb5b1/README.md)
+
+**Source**
+
+- Repository: dastardlyrat/windows-privacy-set-and-audit
+- Revision: 490430771d832772680c97acc9124638f70cb5b1
+- Location: [Pinned source location](https://github.com/dastardlyrat/windows-privacy-set-and-audit/tree/490430771d832772680c97acc9124638f70cb5b1)
+- Evidence 1: [Source document](https://github.com/dastardlyrat/windows-privacy-set-and-audit/blob/490430771d832772680c97acc9124638f70cb5b1/README.md)
+- Evidence 2: [Source document](https://github.com/dastardlyrat/windows-privacy-set-and-audit/blob/490430771d832772680c97acc9124638f70cb5b1/PUBLIC_RELEASE_CHECKLIST.md)
+
+**Related capabilities**
+
+None recorded.
+
+**Status and limits**
+
+- Source-stated status: v2.0 public-source/offline-validated; not Windows-runtime-certified.
+- Availability: Actual Windows runtime certification and change/restore validation remain open. Multiple changes are not atomic. Release checklist retains unchecked publication confirmation despite public repository availability. No software license has been selected. Reports, plans, and backups are private; base64 is not encryption.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 490430771d832772680c97acc9124638f70cb5b1
+- Scope: Source instructions and relevant reports reviewed at pinned revisions; public repository visibility checked. Historical validation is source-reported. No installation, execution, live Windows collection, settings change, or runtime qualification performed for this catalog review.
 
 [Back to contents](#contents)
 
