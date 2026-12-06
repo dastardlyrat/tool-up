@@ -4,7 +4,7 @@
   "repository": "dastardlyrat/tool-up",
   "emphasis": "flows",
   "description": "Account-specific capability catalog emphasizing flows, with room for other capabilities.",
-  "coverage": "30 entries: the account machine interface and 29 selected capability records across six reviewed batches. Collection, component, and source/package entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.",
+  "coverage": "31 entries: the account machine interface and 30 selected capability records from six initial batches and a targeted rendering review. Collection, component, and source/package entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.",
   "category_definitions": {
     "tools": "Programs or utilities that perform tasks.",
     "skills": "Task guidance packaged for an agent.",
@@ -1193,6 +1193,44 @@
         "date": "2026-12-06",
         "revision": "6296d94a1b9550eea64c4d3ca4135ec75bad6511",
         "scope": "Source instructions and supporting reports checked at pinned revisions; public repository visibility and overlap with existing records reviewed. Historical validation is source-reported. No installations, skill activation, program execution, live retrieval, database creation, or runtime tests performed in this catalog review."
+      }
+    },
+    {
+      "id": "dastardlyrat.reshade-preset-catalog",
+      "name": "ReShade Preset Catalog",
+      "owner": "dastardlyrat",
+      "categories": [
+        "reference_resources",
+        "templates"
+      ],
+      "purpose": "Index saved ReShade presets, recorded enabled-technique order, and technique-usage rankings across 89 presets in 38 game folders.",
+      "when_to_use": [
+        "When locating preset settings or consulting the collection's explicitly scoped usage ranking."
+      ],
+      "source": {
+        "repository": "dastardlyrat/reshade-preset-catalog",
+        "revision": "42972196723b5545c4060e2be10300998d8783fb",
+        "url": "https://github.com/dastardlyrat/reshade-preset-catalog/tree/42972196723b5545c4060e2be10300998d8783fb",
+        "evidence": [
+          "https://github.com/dastardlyrat/reshade-preset-catalog/blob/42972196723b5545c4060e2be10300998d8783fb/README.md",
+          "https://github.com/dastardlyrat/reshade-preset-catalog/blob/42972196723b5545c4060e2be10300998d8783fb/Catalog.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/dastardlyrat/reshade-preset-catalog/blob/42972196723b5545c4060e2be10300998d8783fb/README.md",
+      "prerequisites": [
+        "Obtain and inspect the shader implementations required by a selected preset separately.",
+        "Read the ranking methodology and its excluded custom-effect families."
+      ],
+      "related_capabilities": [],
+      "status": {
+        "source_stated": "Settings-derived reference collection; purpose descriptions are inferred.",
+        "availability": "Descriptions are not measured effect behavior, and rankings are not quality scores or a complete technique census. Names are counted once per preset case-insensitively, with stated exclusions. Recorded effect order does not establish runtime compatibility or visual acceptance.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "42972196723b5545c4060e2be10300998d8783fb",
+        "scope": "Pinned source guidance and relevant validation checked. Preset catalog methodology reviewed through a bounded opening sample, not a row-by-row audit. Historical checks and owner feedback remain source-reported. No binary download, installation, shader compile, GPU timing, or application execution performed."
       }
     }
   ]
