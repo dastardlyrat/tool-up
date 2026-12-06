@@ -1,6 +1,6 @@
 # dastardlyrat capability catalog
 
-Twenty-one entries: the account machine interface and twenty selected capability records across four reviewed batches. Collection and component entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.
+Twenty-six entries: the account machine interface and twenty-five selected capability records across five reviewed batches. Collection, component, and source/package entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.
 
 Emphasis: **flows**. Sections organize browsing by task; category labels describe kinds and can overlap. Each record appears once. Read status, prerequisites, and pinned sources before dependent work.
 
@@ -34,6 +34,12 @@ Emphasis: **flows**. Sections organize browsing by task; category labels describ
   - [Windows Power Plan Explorer](#cap-dastardlyrat-windows-power-plan-explorer)
   - [Windows Security Settings Explorer](#cap-dastardlyrat-windows-security-settings-explorer)
   - [Windows Privacy Set and Audit v2.0](#cap-dastardlyrat-windows-privacy-set-and-audit)
+- [ReShade effects and rendering workflows](#reshade-effects-and-rendering-workflows)
+  - [Lazara](#cap-dastardlyrat-lazara)
+  - [Occult Box](#cap-dastardlyrat-occult-box)
+  - [miXSR_hexer](#cap-dastardlyrat-mixsr-hexer)
+  - [Lazara ReShade Revival Package](#cap-dastardlyrat-lazara-revival-package)
+  - [OpenSurface / Camera Obscura](#cap-dastardlyrat-opensurface)
 - [Category definitions](#category-definitions)
 
 ## Orientation and interfaces
@@ -1053,6 +1059,255 @@ None recorded.
 - Date: 2026-12-06
 - Revision: 490430771d832772680c97acc9124638f70cb5b1
 - Scope: Source instructions and relevant reports reviewed at pinned revisions; public repository visibility checked. Historical validation is source-reported. No installation, execution, live Windows collection, settings change, or runtime qualification performed for this catalog review.
+
+[Back to contents](#contents)
+
+## ReShade effects and rendering workflows
+
+Individual effects, shader collections, and ordered preset packages serve different discovery needs. Related-capability links identify shared-source or package relationships, not independent implementation or transferred qualification. Review each source's restrictions before use.
+
+<a name="cap-dastardlyrat-lazara"></a>
+
+### Lazara
+
+Provide a source-derived ReShade color-recovery and degradation effect with controls and diagnostic views.
+
+**Identity:** dastardlyrat.lazara  
+**Name:** Lazara  
+**Owner:** dastardlyrat  
+**Categories:** tools, plugins
+
+**When to use**
+
+- When evaluating supported scene-color recovery or intentional luma-preserving degradation.
+
+**Prerequisites**
+
+- Compatible ReShade installation and preserved documented shader layout.
+- Inspect the current source validation and test in the actual game/preset before acceptance.
+
+**Start here:** [Source usage entry point](https://github.com/dastardlyrat/lazara/blob/babf4c874ca71413b1b44f92112ff04d0b9d1544/README.md)
+
+**Source**
+
+- Repository: dastardlyrat/lazara
+- Revision: babf4c874ca71413b1b44f92112ff04d0b9d1544
+- Location: [Pinned source location](https://github.com/dastardlyrat/lazara/tree/babf4c874ca71413b1b44f92112ff04d0b9d1544)
+- Evidence 1: [Source document](https://github.com/dastardlyrat/lazara/blob/babf4c874ca71413b1b44f92112ff04d0b9d1544/README.md)
+- Evidence 2: [Source document](https://github.com/dastardlyrat/lazara/blob/babf4c874ca71413b1b44f92112ff04d0b9d1544/docs/VALIDATION.md)
+
+**Related capabilities**
+
+- [Lazara ReShade Revival Package](#cap-dastardlyrat-lazara-revival-package) — dastardlyrat.lazara-revival-package
+- [OpenSurface / Camera Obscura](#cap-dastardlyrat-opensurface) — dastardlyrat.opensurface
+
+**Status and limits**
+
+- Source-stated status: Published shader source with static/model checks; live ReShade compile and visual acceptance pending.
+- Availability: Current record includes December 4 corrections. Normalized-SDR compatibility does not establish HDR or colorimetric accuracy. No project-wide license is declared. The Revival package's earlier pinned copy must not inherit this source revision's status.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: babf4c874ca71413b1b44f92112ff04d0b9d1544
+- Scope: Source instructions, supporting status/review documents, and pinned references checked; repository visibility observed public. Historical validation is source-reported. No software installed, applications run, shaders compiled, or capability runtime validation performed in this catalog review.
+
+[Back to contents](#contents)
+
+<a name="cap-dastardlyrat-occult-box"></a>
+
+### Occult Box
+
+Index shader families and reusable include surfaces for image shaping, diagnostics, and lighting experiments.
+
+**Identity:** dastardlyrat.occult-box  
+**Name:** Occult Box  
+**Owner:** dastardlyrat  
+**Categories:** tools, plugins, libraries
+
+**When to use**
+
+- When selecting a shader family and following its actual effect/include processing path.
+
+**Prerequisites**
+
+- Compatible ReShade installation and the selected family's documented dependency layout.
+- Inspect diagnostics and source, then compile and test the selected effect individually.
+
+**Start here:** [Source usage entry point](https://github.com/dastardlyrat/Occult-Box/blob/d037db1552573d986219bd78891fcb3e4e89f4b8/README.md)
+
+**Source**
+
+- Repository: dastardlyrat/Occult-Box
+- Revision: d037db1552573d986219bd78891fcb3e4e89f4b8
+- Location: [Pinned source location](https://github.com/dastardlyrat/Occult-Box/tree/d037db1552573d986219bd78891fcb3e4e89f4b8)
+- Evidence 1: [Source document](https://github.com/dastardlyrat/Occult-Box/blob/d037db1552573d986219bd78891fcb3e4e89f4b8/README.md)
+
+**Related capabilities**
+
+- [Lazara ReShade Revival Package](#cap-dastardlyrat-lazara-revival-package) — dastardlyrat.lazara-revival-package
+
+**Status and limits**
+
+- Source-stated status: Collection-level shader source catalog.
+- Availability: Documented 36 effects and 126 headers are source inventory, not universal live-test coverage. Some headers refer to an absent license-notice file; no project-wide replacement terms are inferred.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: d037db1552573d986219bd78891fcb3e4e89f4b8
+- Scope: Source instructions, supporting status/review documents, and pinned references checked; repository visibility observed public. Historical validation is source-reported. No software installed, applications run, shaders compiled, or capability runtime validation performed in this catalog review.
+
+[Back to contents](#contents)
+
+<a name="cap-dastardlyrat-mixsr-hexer"></a>
+
+### miXSR_hexer
+
+Locate restricted ReShade preview and audit material, starting with shared-mask orchestration and source/runtime claim comparison.
+
+**Identity:** dastardlyrat.mixsr-hexer  
+**Name:** miXSR_hexer  
+**Owner:** dastardlyrat  
+**Categories:** reference_resources, plugins
+
+**When to use**
+
+- When inspecting historical shader patterns within the source's permitted private-preview scope.
+
+**Prerequisites**
+
+- Read LICENSE.md before use.
+- Use only for private ReShade preview, evaluation, and testing within the stated restrictions.
+- Start with the shared-mask orchestrator and add dependent families one at a time.
+
+**Start here:** [Source usage entry point](https://github.com/dastardlyrat/miXSR_hexer/blob/02933336b636739578d88df3fd948a647f97e72a/README.md)
+
+**Source**
+
+- Repository: dastardlyrat/miXSR_hexer
+- Revision: 02933336b636739578d88df3fd948a647f97e72a
+- Location: [Pinned source location](https://github.com/dastardlyrat/miXSR_hexer/tree/02933336b636739578d88df3fd948a647f97e72a)
+- Evidence 1: [Source document](https://github.com/dastardlyrat/miXSR_hexer/blob/02933336b636739578d88df3fd948a647f97e72a/README.md)
+- Evidence 2: [Source document](https://github.com/dastardlyrat/miXSR_hexer/blob/02933336b636739578d88df3fd948a647f97e72a/LICENSE.md)
+
+**Related capabilities**
+
+None recorded.
+
+**Status and limits**
+
+- Source-stated status: RC3-era restricted preview and audit source; not a finished release.
+- Availability: Production use and redistribution are prohibited without further permission. Numerous function claims remain provisional or suspected. This catalog links to source and restrictions; it does not copy or distribute shader contents.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 02933336b636739578d88df3fd948a647f97e72a
+- Scope: Source instructions, supporting status/review documents, and pinned references checked; repository visibility observed public. Historical validation is source-reported. No software installed, applications run, shaders compiled, or capability runtime validation performed in this catalog review.
+
+[Back to contents](#contents)
+
+<a name="cap-dastardlyrat-lazara-revival-package"></a>
+
+### Lazara ReShade Revival Package
+
+Coordinate an install-ready preset with 18 techniques across 15 effect files, including same-frame color, luma, and detail capture/reapply.
+
+**Identity:** dastardlyrat.lazara-revival-package  
+**Name:** Lazara ReShade Revival Package  
+**Owner:** dastardlyrat  
+**Categories:** flows, plugins, tools
+
+**When to use**
+
+- When evaluating the declared ordered image-processing preset and its pinned dependency closure.
+
+**Prerequisites**
+
+- ReShade and the complete packaged directory layout and technique order.
+- Preserve the installation's ReShade.fxh and inspect component-specific license boundaries.
+
+**Start here:** [Source usage entry point](https://github.com/dastardlyrat/Lazara-Reshade-Revival-Package/blob/647168446ab91ca229e92fb99ada263b522de094/README.md)
+
+**Source**
+
+- Repository: dastardlyrat/Lazara-Reshade-Revival-Package
+- Revision: 647168446ab91ca229e92fb99ada263b522de094
+- Location: [Pinned source location](https://github.com/dastardlyrat/Lazara-Reshade-Revival-Package/tree/647168446ab91ca229e92fb99ada263b522de094)
+- Evidence 1: [Source document](https://github.com/dastardlyrat/Lazara-Reshade-Revival-Package/blob/647168446ab91ca229e92fb99ada263b522de094/README.md)
+
+**Related capabilities**
+
+- [Lazara](#cap-dastardlyrat-lazara) — dastardlyrat.lazara
+- [Occult Box](#cap-dastardlyrat-occult-box) — dastardlyrat.occult-box
+- [OpenSurface / Camera Obscura](#cap-dastardlyrat-opensurface) — dastardlyrat.opensurface
+
+**Status and limits**
+
+- Source-stated status: Curated preset and effect package; structural source/preset validation.
+- Availability: Pinned source locks and structural validation do not establish a fresh live compile, performance, or visual acceptance run. Bundles earlier source revisions; current standalone source status does not automatically transfer. Component licenses differ.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 647168446ab91ca229e92fb99ada263b522de094
+- Scope: Source instructions, supporting status/review documents, and pinned references checked; repository visibility observed public. Historical validation is source-reported. No software installed, applications run, shaders compiled, or capability runtime validation performed in this catalog review.
+
+[Back to contents](#contents)
+
+<a name="cap-dastardlyrat-opensurface"></a>
+
+### OpenSurface / Camera Obscura
+
+Index Camera Obscura include APIs and image tools for denoising, guided detail, same-frame detail caching, and color revival.
+
+**Identity:** dastardlyrat.opensurface  
+**Name:** OpenSurface / Camera Obscura  
+**Owner:** dastardlyrat  
+**Categories:** tools, plugins, libraries, flows
+
+**When to use**
+
+- When selecting a Camera Obscura member and its installation and diagnostic workflow.
+
+**Prerequisites**
+
+- Compatible ReShade installation; follow the chosen member's installation model.
+- Preserve the installation's ReShade.fxh; it is not bundled or replaced.
+- Inspect member-specific readiness rather than inferring a collection-wide live qualification.
+
+**Start here:** [Source usage entry point](https://github.com/dastardlyrat/OpenSurface/blob/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/README.md)
+
+**Source**
+
+- Repository: dastardlyrat/OpenSurface
+- Revision: 9232e5aaba1e95b8c141e4fa8508fae2fcc428a6
+- Location: [Pinned source location](https://github.com/dastardlyrat/OpenSurface/tree/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6)
+- Evidence 1: [Source document](https://github.com/dastardlyrat/OpenSurface/blob/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/README.md)
+- Evidence 2: [Source document](https://github.com/dastardlyrat/OpenSurface/blob/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/docs/VALIDATION.md)
+- Evidence 3: [Source document](https://github.com/dastardlyrat/OpenSurface/blob/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/PUBLISHING.md)
+
+**Related capabilities**
+
+- [Lazara](#cap-dastardlyrat-lazara) — dastardlyrat.lazara
+- [Lazara ReShade Revival Package](#cap-dastardlyrat-lazara-revival-package) — dastardlyrat.lazara-revival-package
+
+**Status and limits**
+
+- Source-stated status: Collection-level public Camera Obscura distribution with member-specific readiness.
+- Availability: Recorded 20/20 repository checks establish bounded structural and publication properties, not every effect in every game. Software is MIT unless individual files state otherwise; screenshot terms differ. Shared source and Revival-package material are distinct publication surfaces, not independent implementations.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 9232e5aaba1e95b8c141e4fa8508fae2fcc428a6
+- Scope: Source instructions, supporting status/review documents, and pinned references checked; repository visibility observed public. Historical validation is source-reported. No software installed, applications run, shaders compiled, or capability runtime validation performed in this catalog review.
 
 [Back to contents](#contents)
 
