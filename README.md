@@ -25,11 +25,11 @@ Read [Using the catalog](docs/USING-THE-CATALOG.md) for practical guidance and [
 | Explore lexical sources or inspect webmail links | [Language and browser workflows](CATALOG.md#language-and-browser-workflows) |
 | Preserve an image study or check a same-view redraw | [Image study and comparison](CATALOG.md#image-study-and-comparison) |
 | Inspect Windows settings or review explicit configuration changes | [Windows inspection and configuration](CATALOG.md#windows-inspection-and-configuration) |
-| Select ReShade effects, shader collections, or an ordered preset workflow | [ReShade effects and rendering workflows](CATALOG.md#reshade-effects-and-rendering-workflows) |
+| Select ReShade effects, shader collections, preset references, or an ordered workflow | [ReShade effects and rendering workflows](CATALOG.md#reshade-effects-and-rendering-workflows) |
 
 ## Current coverage
 
-The catalog contains 30 entries: [This Repository Machine Interface](https://github.com/dastardlyrat/this-repository-machine-interface) and 29 selected capability records across six reviewed batches. Eight task-oriented sections organize the selection. Collection, component, and source/package entries can overlap, so entry totals are not counts of distinct implementations. This is a bounded selection, not a complete account inventory. Incoming sources and automated intake remain deferred. Empty categories do not mean the account lacks those capabilities.
+The catalog contains 31 entries: [This Repository Machine Interface](https://github.com/dastardlyrat/this-repository-machine-interface) and 30 selected capability records from six initial batches and a targeted rendering review. Eight task-oriented sections organize the selection. Collection, component, and source/package entries can overlap, so entry totals are not counts of distinct implementations. This is a bounded selection, not a complete account inventory. Incoming sources and automated intake remain deferred. Empty categories do not mean the account lacks those capabilities.
 
 This catalog is separate from the [account machine interface](https://github.com/dastardlyrat/this-repository-machine-interface). The interface remains the source for its own orientation and request-admission records. Catalog entries point to instructions; they do not grant execution authority or establish runtime readiness.
 
