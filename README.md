@@ -1,3 +1,5 @@
+# Workflow and Research Capability Discovery Catalog
+
 # tool-up — dastardlyrat
 
 Find a capability, understand whether it fits your task, and follow its source instructions.
